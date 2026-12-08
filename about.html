@@ -1,1229 +1,366 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
+    <script>
+        (function () {
+            try {
+                var s = localStorage.getItem('unix-shop-theme');
+                var t = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
 
     <meta charset="UTF-8">
 
     <title>درباره یونیکس شاپ | فروشگاه محصولات دیجیتال در ارومیه</title>
-<meta name="description" content="درباره یونیکس شاپ در ارومیه؛ معرفی مجموعه و حوزه فعالیت در زمینه لپ‌تاپ، کامپیوتر، مانیتور و لوازم جانبی دیجیتال.">
-<link rel="canonical" href="https://unix-shop.ir/about.html">
-<meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="درباره یونیکس شاپ در ارومیه؛ معرفی مجموعه و حوزه فعالیت در زمینه لپ‌تاپ، کامپیوتر، مانیتور و لوازم جانبی دیجیتال.">
+    <link rel="canonical" href="https://unix-shop.ir/about.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet"
-          href="css/style.css?v=1.7.0">
+    <link rel="stylesheet" href="css/style.css?v=1.7.0">
 
-
-<style id="unix-about-polish">
-/* =========================================================
-   UNIX SHOP — ABOUT PAGE POLISH
-   Page-specific enhancements; keeps the global stylesheet intact.
-========================================================= */
-.about-page {
-    --ux-blue: #2563eb;
-    --ux-blue-dark: #1d4ed8;
-    --ux-ink: #0f172a;
-    --ux-muted: #64748b;
-    --ux-line: #e2e8f0;
-    --ux-soft: #f8fafc;
-}
-
-.about-page .about-hero-content {
-    position: relative;
-    z-index: 2;
-}
-
-.about-page .about-hero-actions a,
-.about-page .contact-actions a,
-.about-page .about-location-actions a {
-    transition: transform .2s ease, box-shadow .2s ease, background .2s ease,
-                border-color .2s ease, color .2s ease;
-}
-
-.about-page .about-hero-actions a:hover,
-.about-page .contact-actions a:hover,
-.about-page .about-location-actions a:hover {
-    transform: translateY(-2px);
-}
-
-/* Quick facts */
-.about-page .about-quick-facts {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-    margin-top: 24px;
-    max-width: 760px;
-}
-
-.about-page .about-quick-fact {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    min-height: 58px;
-    padding: 10px 13px;
-    border: 1px solid rgba(148, 163, 184, .22);
-    border-radius: 14px;
-    background: rgba(255,255,255,.72);
-    box-shadow: 0 8px 24px rgba(15, 23, 42, .05);
-    backdrop-filter: blur(8px);
-}
-
-.about-page .about-quick-fact-icon {
-    display: grid;
-    place-items: center;
-    flex: 0 0 34px;
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: #eff6ff;
-    color: var(--ux-blue);
-    font-size: 15px;
-    font-weight: 800;
-}
-
-.about-page .about-quick-fact strong {
-    display: block;
-    color: var(--ux-ink);
-    font-size: 12px;
-    line-height: 1.45;
-}
-
-.about-page .about-quick-fact small {
-    display: block;
-    margin-top: 2px;
-    color: var(--ux-muted);
-    font-size: 10px;
-}
-
-/* Value cards */
-.about-page .about-value-card {
-    position: relative;
-    overflow: hidden;
-    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
-}
-
-.about-page .about-value-card::after {
-    content: "";
-    position: absolute;
-    inset: auto 0 0 0;
-    height: 3px;
-    background: linear-gradient(90deg, #2563eb, #38bdf8);
-    transform: scaleX(0);
-    transform-origin: right;
-    transition: transform .22s ease;
-}
-
-.about-page .about-value-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 18px 38px rgba(15,23,42,.09);
-    border-color: rgba(37,99,235,.20);
-}
-
-.about-page .about-value-card:hover::after {
-    transform: scaleX(1);
-}
-
-/* Offer block */
-.about-page .about-offer-card {
-    position: relative;
-    overflow: hidden;
-    box-shadow: 0 20px 50px rgba(15,23,42,.08);
-}
-
-.about-page .about-offer-card::before {
-    content: "";
-    position: absolute;
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    background: rgba(37,99,235,.08);
-    top: -110px;
-    left: -80px;
-    pointer-events: none;
-}
-
-.about-page .about-offer-categories span {
-    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
-}
-
-.about-page .about-offer-categories span:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(15,23,42,.07);
-}
-
-/* Location */
-.about-page .about-location-grid {
-    position: relative;
-    overflow: hidden;
-    border-radius: 22px;
-}
-
-.about-page .about-location-grid::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border: 1px solid rgba(255,255,255,.55);
-    border-radius: inherit;
-    pointer-events: none;
-}
-
-.about-page .about-location-content {
-    position: relative;
-    z-index: 2;
-}
-
-.about-page .about-location-address {
-    transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.about-page .about-location-address:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 26px rgba(15,23,42,.07);
-}
-
-.about-page .about-location-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 18px;
-}
-
-.about-page .about-location-actions a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 44px;
-    padding: 0 16px;
-    border-radius: 11px;
-    font-weight: 800;
-    text-decoration: none;
-}
-
-.about-page .map-button-primary {
-    color: #fff;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8);
-    box-shadow: 0 9px 22px rgba(37,99,235,.23);
-}
-
-.about-page .map-button-primary:hover {
-    box-shadow: 0 13px 28px rgba(37,99,235,.30);
-}
-
-.about-page .map-button-secondary {
-    color: #1e40af;
-    background: #fff;
-    border: 1px solid #bfdbfe;
-}
-
-.about-page .map-button-secondary:hover {
-    background: #eff6ff;
-    border-color: #93c5fd;
-}
-
-.about-page .about-coordinates {
-    margin-top: 10px;
-    color: rgba(100,116,139,.9);
-    font-size: 10px;
-    direction: ltr;
-    text-align: right;
-}
-
-/* Contact CTA polish */
-.about-page .contact-card {
-    position: relative;
-    overflow: hidden;
-    box-shadow: 0 22px 55px rgba(15,23,42,.12);
-}
-
-.about-page .contact-card::after {
-    content: "";
-    position: absolute;
-    width: 180px;
-    height: 180px;
-    border: 1px solid rgba(255,255,255,.12);
-    border-radius: 50%;
-    left: -50px;
-    bottom: -90px;
-    pointer-events: none;
-}
-
-/* Mobile */
-@media (max-width: 900px) {
-    .about-page .about-quick-facts {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 560px) {
-    .about-page .about-quick-facts {
-        grid-template-columns: 1fr;
-    }
-
-    .about-page .about-quick-fact {
-        min-height: 54px;
-    }
-
-    .about-page .about-location-actions {
-        flex-direction: column;
-    }
-
-    .about-page .about-location-actions a {
-        width: 100%;
-    }
-}
-</style>
-
-    <link rel="icon" href="images/favicon.ico" sizes="any">
+    <!-- Favicons -->
+    <link rel="icon" href="images/Favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="images/Favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/Favicon/favicon-16x16.png">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/Favicon/apple-touch-icon.png">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+    <script type="application/ld+json">
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "خانه",
-      "item": "https://unix-shop.ir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "درباره ما",
-      "item": "https://unix-shop.ir/about.html"
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "خانه",
+                "item": "https://unix-shop.ir/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "درباره ما",
+                "item": "https://unix-shop.ir/about.html"
+            }
+        ]
     }
-  ]
-}
-</script>
-</head>
+    </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/shared-layout.css?v=1.0.2">
+
+    <style id="unix-about-redesign-v3">
+        .about-page{--ab-ink:#111827;--ab-muted:#64748b;--ab-line:rgba(148,163,184,.22);--ab-card:var(--card-bg,#fff);overflow-x:hidden}.about-page main{overflow:hidden}.about-page .ab-wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto}
+        .about-page .ab-hero{position:relative;padding:78px 0 66px;background:radial-gradient(ellipse at 12% 18%,rgba(34,211,238,.18),transparent 34%),radial-gradient(ellipse at 82% 22%,rgba(139,92,246,.20),transparent 36%),linear-gradient(135deg,#10152b 0%,#171d3c 54%,#202451 100%);color:#fff;isolation:isolate}
+        .about-page .ab-hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(90deg,#000,transparent 88%)}
+        .about-page .ab-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}.about-page .ab-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(165,180,252,.28);border-radius:999px;background:rgba(255,255,255,.07);color:#c7d2fe;font-size:12px;font-weight:800}.about-page .ab-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#67e8f9;box-shadow:0 0 0 5px rgba(103,232,249,.12)}
+        .about-page .ab-hero h1{margin:22px 0 18px;font-size:clamp(34px,5vw,58px);line-height:1.35;font-weight:900;letter-spacing:-1.8px}.about-page .ab-hero h1 span{display:block;background:linear-gradient(90deg,#67e8f9,#a5b4fc 58%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}.about-page .ab-hero-copy{max-width:590px;color:#cbd5e1;font-size:15px;line-height:2.25}
+        .about-page .ab-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.about-page .ab-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border-radius:13px;text-decoration:none;font-size:13px;font-weight:900;transition:.2s}.about-page .ab-btn:hover{transform:translateY(-3px)}.about-page .ab-btn-primary{background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;box-shadow:0 12px 28px rgba(99,102,241,.3)}.about-page .ab-btn-ghost{border:1px solid rgba(255,255,255,.24);color:#fff;background:rgba(255,255,255,.06)}
+        .about-page .ab-hero-art{position:relative;min-height:370px;display:grid;place-items:center}.about-page .ab-device{position:relative;width:min(420px,100%);height:270px;border:1px solid rgba(255,255,255,.25);border-radius:25px;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.035));box-shadow:0 35px 90px rgba(0,0,0,.35);transform:rotate(-5deg);backdrop-filter:blur(10px)}.about-page .ab-device-screen{position:absolute;inset:13px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 70% 25%,rgba(103,232,249,.8),transparent 24%),linear-gradient(135deg,#252d64,#7546b8 58%,#151b3c)}.about-page .ab-device-screen:before,.about-page .ab-device-screen:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.2);border-radius:50%;width:230px;height:230px;left:15%;top:10%;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 56px rgba(255,255,255,.025)}.about-page .ab-device-screen:after{width:130px;height:130px;left:28%;top:26%;background:linear-gradient(135deg,rgba(103,232,249,.5),rgba(167,139,250,.22))}.about-page .ab-device-logo{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:74px;font-weight:900;text-shadow:0 10px 35px rgba(0,0,0,.3)}.about-page .ab-device-base{position:absolute;bottom:-17px;left:-5%;width:110%;height:19px;border-radius:3px 3px 18px 18px;background:linear-gradient(90deg,#64748b,#e2e8f0 45%,#64748b);box-shadow:0 14px 20px rgba(0,0,0,.22)}
+        .about-page .ab-float{position:absolute;display:flex;align-items:center;gap:10px;padding:13px 16px;border:1px solid rgba(255,255,255,.22);border-radius:15px;background:rgba(15,23,42,.72);box-shadow:0 18px 40px rgba(0,0,0,.22);backdrop-filter:blur(12px);color:#fff;font-size:12px;font-weight:800}.about-page .ab-float b{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:rgba(103,232,249,.15);color:#67e8f9;font-size:17px}.about-page .ab-float-one{top:28px;right:-4px}.about-page .ab-float-two{bottom:30px;left:-8px}
+        .about-page .ab-stats{background:var(--surface,#f8fafc);border-bottom:1px solid var(--ab-line)}.about-page .ab-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0}.about-page .ab-stat{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px;border-left:1px solid var(--ab-line)}.about-page .ab-stat:last-child{border-left:0}.about-page .ab-stat-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:rgba(99,102,241,.1);color:#6366f1;font-size:18px}.about-page .ab-stat strong{display:block;color:var(--ab-ink);font-size:13px}.about-page .ab-stat small{display:block;color:var(--ab-muted);font-size:10px;margin-top:3px}
+        .about-page .ab-section{padding:82px 0}.about-page .ab-section-soft{background:var(--surface,#f8fafc)}.about-page .ab-heading{text-align:center;max-width:700px;margin:0 auto 38px}.about-page .ab-eyebrow{display:inline-block;color:#6366f1;font-size:12px;font-weight:900}.about-page .ab-heading h2,.about-page .ab-story h2{margin:12px 0;color:var(--ab-ink);font-size:clamp(25px,3.5vw,38px);line-height:1.55;font-weight:900}.about-page .ab-heading h2 span,.about-page .ab-story h2 span{color:#6366f1}.about-page .ab-heading p,.about-page .ab-story p{color:var(--ab-muted);font-size:14px;line-height:2.2}
+        .about-page .ab-story{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:start}.about-page .ab-story-aside{position:sticky;top:30px;padding:28px;border-radius:22px;background:linear-gradient(145deg,#171d3c,#30356c);color:#fff;overflow:hidden}.about-page .ab-story-aside:after{content:"U";position:absolute;left:-4px;bottom:-65px;font-size:190px;font-weight:900;color:rgba(255,255,255,.055);line-height:1}.about-page .ab-story-aside small{color:#a5b4fc;font-size:11px;font-weight:800}.about-page .ab-story-aside strong{display:block;margin:12px 0;font-size:25px;line-height:1.7}.about-page .ab-story-aside p{color:#cbd5e1;font-size:12px;line-height:2}.about-page .ab-story-copy p{margin:0 0 16px;color:var(--ab-muted);font-size:14px;line-height:2.35}.about-page .ab-story-note{display:flex;gap:13px;align-items:flex-start;margin-top:25px;padding:17px;border:1px solid var(--ab-line);border-radius:16px;background:var(--ab-card)}.about-page .ab-story-note b{color:#6366f1;font-size:20px}.about-page .ab-story-note span{color:var(--ab-muted);font-size:12px;line-height:2}
+        .about-page .ab-values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.about-page .ab-value{padding:24px 20px;border:1px solid var(--ab-line);border-radius:19px;background:var(--ab-card);transition:.22s;min-height:205px}.about-page .ab-value:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,23,42,.08);border-color:rgba(99,102,241,.35)}.about-page .ab-value-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,rgba(99,102,241,.14),rgba(34,211,238,.15));color:#6366f1;font-size:21px}.about-page .ab-value h3{margin:18px 0 8px;color:var(--ab-ink);font-size:15px}.about-page .ab-value p{margin:0;color:var(--ab-muted);font-size:12px;line-height:2.1}
+        .about-page .ab-catalog{display:grid;grid-template-columns:1fr 1fr;gap:14px}.about-page .ab-category{display:flex;align-items:center;gap:15px;padding:18px;border:1px solid var(--ab-line);border-radius:17px;background:var(--ab-card);text-decoration:none;transition:.2s}.about-page .ab-category:hover{transform:translateY(-3px);border-color:rgba(99,102,241,.35);box-shadow:0 12px 28px rgba(15,23,42,.06)}.about-page .ab-category-icon{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:15px;background:rgba(99,102,241,.1);color:#6366f1;font-size:22px}.about-page .ab-category strong{display:block;color:var(--ab-ink);font-size:14px}.about-page .ab-category small{display:block;margin-top:4px;color:var(--ab-muted);font-size:11px}.about-page .ab-category em{margin-right:auto;color:#6366f1;font-style:normal;font-size:20px}
+        .about-page .ab-location{display:grid;grid-template-columns:1fr .9fr;gap:30px;align-items:center;padding:34px;border-radius:25px;background:linear-gradient(135deg,#151a36,#292e60);color:#fff;overflow:hidden}.about-page .ab-location h2{margin:12px 0;color:#fff;font-size:30px}.about-page .ab-location p{color:#cbd5e1;font-size:13px;line-height:2.2}.about-page .ab-address{display:flex;gap:12px;align-items:center;margin:20px 0;padding:15px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.06)}.about-page .ab-address b{font-size:20px;color:#67e8f9}.about-page .ab-address span{font-size:12px;color:#e2e8f0;line-height:1.9}.about-page .ab-map{min-height:235px;position:relative;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);border-radius:20px;background:radial-gradient(circle at 50% 50%,rgba(103,232,249,.18),transparent 35%),linear-gradient(135deg,rgba(99,102,241,.24),rgba(255,255,255,.04));overflow:hidden}.about-page .ab-map:before,.about-page .ab-map:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(255,255,255,.16);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025)}.about-page .ab-map-pin{position:relative;z-index:1;display:grid;place-items:center;width:68px;height:68px;border-radius:22px 22px 22px 5px;transform:rotate(-45deg);background:linear-gradient(135deg,#67e8f9,#818cf8);box-shadow:0 16px 35px rgba(0,0,0,.25)}.about-page .ab-map-pin span{transform:rotate(45deg);font-size:25px;font-weight:900;color:#151a36}.about-page .ab-map-label{position:absolute;bottom:18px;color:#cbd5e1;font-size:11px}
+        .about-page .ab-location-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.about-page .ab-location-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:0 15px;border-radius:11px;text-decoration:none;font-size:12px;font-weight:900}.about-page .ab-map-primary{background:#818cf8;color:#fff}.about-page .ab-map-secondary{border:1px solid rgba(255,255,255,.25);color:#fff}
+        .about-page .ab-cta{padding:0 0 82px}.about-page .ab-cta-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:25px;padding:34px 38px;border-radius:23px;background:linear-gradient(110deg,#6366f1,#8b5cf6 55%,#06b6d4);color:#fff;overflow:hidden}.about-page .ab-cta-inner:after{content:"";position:absolute;width:250px;height:250px;border:1px solid rgba(255,255,255,.2);border-radius:50%;left:15%;top:-150px;box-shadow:0 0 0 30px rgba(255,255,255,.06),0 0 0 60px rgba(255,255,255,.04)}.about-page .ab-cta h2{position:relative;z-index:1;margin:0 0 7px;font-size:25px}.about-page .ab-cta p{position:relative;z-index:1;margin:0;color:rgba(255,255,255,.85);font-size:12px;line-height:2}.about-page .ab-cta .ab-btn{position:relative;z-index:1;flex:0 0 auto;background:#fff;color:#4f46e5}
+        @media(max-width:900px){.about-page .ab-hero-grid{grid-template-columns:1fr .8fr;gap:20px}.about-page .ab-values{grid-template-columns:repeat(2,1fr)}.about-page .ab-story{gap:30px}.about-page .ab-location{grid-template-columns:1fr}.about-page .ab-map{min-height:190px}}
+        @media(max-width:650px){.about-page .ab-wrap{width:min(100% - 30px,1180px)}.about-page .ab-hero{padding:52px 0 42px}.about-page .ab-hero-grid{grid-template-columns:1fr}.about-page .ab-hero-art{min-height:260px;margin-top:10px}.about-page .ab-device{width:82%;height:205px}.about-page .ab-device-logo{font-size:58px}.about-page .ab-float-one{right:0;top:4px}.about-page .ab-float-two{left:0;bottom:5px}.about-page .ab-stats-grid{grid-template-columns:repeat(2,1fr);padding:12px 0}.about-page .ab-stat{justify-content:flex-start;border:0;padding:12px 5px}.about-page .ab-section{padding:58px 0}.about-page .ab-story{grid-template-columns:1fr}.about-page .ab-story-aside{position:relative;top:auto}.about-page .ab-values{grid-template-columns:1fr 1fr;gap:10px}.about-page .ab-value{padding:18px 14px;min-height:190px}.about-page .ab-catalog{grid-template-columns:1fr}.about-page .ab-location{padding:23px 18px}.about-page .ab-location h2{font-size:25px}.about-page .ab-cta{padding-bottom:58px}.about-page .ab-cta-inner{align-items:flex-start;flex-direction:column;padding:27px 22px}.about-page .ab-cta h2{font-size:22px}}
+        @media(max-width:390px){.about-page .ab-values{grid-template-columns:1fr}.about-page .ab-stat{gap:8px}.about-page .ab-stat-icon{width:35px;height:35px}}
+        html[data-theme="dark"] .about-page{--ab-ink:#f1f5f9;--ab-muted:#a8b4c7;--ab-line:rgba(148,163,184,.16);--ab-card:#171e2e;--surface:#111827}html[data-theme="dark"] .about-page .ab-stats{background:#111827}html[data-theme="dark"] .about-page .ab-stat strong{color:#f1f5f9}html[data-theme="dark"] .about-page .ab-value,html[data-theme="dark"] .about-page .ab-category,html[data-theme="dark"] .about-page .ab-story-note{background:#171e2e}html[data-theme="light"] .about-page{--ab-ink:#111827;--ab-muted:#64748b;--ab-card:#fff;--surface:#f8fafc}
+    </style>
+</head>
 
 <body class="about-page">
 
+<div class="announcement-bar">
+    <div class="wrap announcement-inner">
+        <span><i class="live-dot"></i> قیمت‌ها و موجودی محصولات به‌روز هستند</span>
+        <span class="announcement-note">برای خرید و دریافت مشاوره با ما در تماس باشید</span>
+        <a href="tel:+989384081327">تماس: ۱۳۲۷ ۴۰۸ ۰۹۳۸  </a>
+    </div>
+</div>
 
-<!-- =====================================================
-     HEADER
-====================================================== -->
-
-<header class="site-header">
-
-    <div class="header-container">
-
-
-        <!-- Logo -->
-
-        <a href="index.html"
-           class="site-logo"
-           aria-label="صفحه اصلی یونیکس شاپ">
-
-            <img src="images/logo.png"
-                 alt="یونیکس شاپ">
-
+<!-- HEADER -->
+<header class="header" id="home">
+    <div class="wrap header-main">
+        <a class="brand" href="index.html" aria-label="صفحه اصلی یونیکس شاپ">
+            <img src="images/logo.png" alt="یونیکس شاپ">
+            <span> یونیکس <span class="brand-accent"> شاپ </span><small>دنیای انتخاب هوشمند</small></span>
         </a>
 
-
-        <!-- Navigation -->
-
-        <nav class="main-nav"
-             aria-label="منوی اصلی">
-
-            <a href="index.html"
-               class="nav-link">
-
-                خانه
-
-            </a>
-
-            <a href="products.html"
-               class="nav-link">
-
-                محصولات
-
-            </a>
-
-            <a href="about.html"
-               class="nav-link active"
-               aria-current="page">
-
-                درباره ما
-
-            </a>
-
-            <a href="contact.html"
-               class="nav-link">
-
-                تماس با ما
-
-            </a>
-
+        <nav class="main-nav" aria-label="منوی اصلی">
+            <a class="nav-link" href="index.html#home">خانه</a>
+            <a class="nav-link" href="index.html#categories">دسته‌بندی‌ها</a>
+            <a class="nav-link" href="products.html">محصولات</a>
+            <a class="nav-link" href="products.html?finder=1">راهنمای انتخاب</a>
+            <a class="nav-link" href="compare.html">مقایسه محصولات</a>
+            <a class="nav-link active" href="about.html">درباره ما</a>
+            <a class="nav-link" href="contact.html">تماس با ما</a>
         </nav>
 
-
-        <!-- Header actions -->
-
         <div class="header-actions">
-
-            <a href="products.html"
-               class="header-contact">
-
-                مشاهده محصولات
-
-                <span aria-hidden="true">
-                    ←
-                </span>
-
-            </a>
-
-
-            <!-- Mobile menu -->
-
-            <button
-                class="mobile-menu-button"
-                type="button"
-                aria-label="باز کردن منوی سایت"
-                aria-expanded="false"
-                aria-controls="mainNavigation">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
+            <a class="header-contact" href="contact.html"><span>مشاوره و خرید</span><b>←</b></a>
+            <button class="theme-toggle" type="button" aria-label="تغییر حالت روشن و تاریک" aria-pressed="false">
+                <span class="theme-toggle-icon theme-toggle-sun">☀</span>
+                <span class="theme-toggle-track"><span class="theme-toggle-thumb"></span></span>
+                <span class="theme-toggle-icon theme-toggle-moon">☾</span>
             </button>
-
+            <button class="mobile-menu-button" type="button" aria-label="باز کردن منوی سایت" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-
-
     </div>
-
 </header>
 
+<main class="about-page">
 
-
-<!-- =====================================================
-     MAIN
-====================================================== -->
-
-<main>
-
-
-<!-- =====================================================
-     ABOUT HERO
-====================================================== -->
-
-<section class="about-hero">
-
-    <div class="section-container">
-
-
-        <div class="about-hero-content">
-
-
-            <span class="section-eyebrow">
-
-                درباره یونیکس شاپ
-
-            </span>
-
-
-            <h1 class="about-hero-title">
-
-                <span class="about-hero-line">
-
-                    انتخابی مطمئن برای
-
-                </span>
-
-                <span class="about-hero-highlight">
-
-                    دنیای دیجیتال
-
-                </span>
-
-            </h1>
-
-
-            <p>
-
-                یونیکس شاپ تلاش می‌کند انتخاب محصولات دیجیتال را
-                ساده‌تر و شفاف‌تر کند؛ از معرفی محصول و بررسی مشخصات
-                تا ارتباط مستقیم با مشتری و راهنمایی برای انتخاب مناسب.
-
-            </p>
-
-
-            <div class="about-hero-actions">
-
-                <a href="products.html"
-                   class="about-primary">
-
-                    مشاهده محصولات
-
-                    <span aria-hidden="true">
-                        ←
-                    </span>
-
-                </a>
-
-
-                <a href="contact.html"
-                   class="about-secondary">
-
-                    ارتباط با ما
-
-                </a>
-
-            </div>
-
-
-            <div class="about-quick-facts" aria-label="ویژگی‌های یونیکس شاپ">
-
-                <div class="about-quick-fact">
-                    <span class="about-quick-fact-icon" aria-hidden="true">⌖</span>
-                    <div>
-                        <strong>فروشگاه در ارومیه</strong>
-                        <small>آذربایجان غربی</small>
-                    </div>
-                </div>
-
-                <div class="about-quick-fact">
-                    <span class="about-quick-fact-icon" aria-hidden="true">▣</span>
-                    <div>
-                        <strong>محصولات دیجیتال</strong>
-                        <small>لپ‌تاپ، مانیتور و لوازم جانبی</small>
-                    </div>
-                </div>
-
-                <div class="about-quick-fact">
-                    <span class="about-quick-fact-icon" aria-hidden="true">✓</span>
-                    <div>
-                        <strong>انتخاب آگاهانه</strong>
-                        <small>اطلاعات ساده و قابل بررسی</small>
-                    </div>
-                </div>
-
-                <div class="about-quick-fact">
-                    <span class="about-quick-fact-icon" aria-hidden="true">↗</span>
-                    <div>
-                        <strong>ارتباط مستقیم</strong>
-                        <small>برای مشاوره و اطلاعات بیشتر</small>
-                    </div>
-                </div>
-
-            </div>
-
-
-        </div>
-
-
-        <!-- Decorative visual -->
-
-        <div class="about-hero-visual"
-             aria-hidden="true">
-
-            <div class="about-orbit orbit-one"></div>
-
-            <div class="about-orbit orbit-two"></div>
-
-            <div class="about-logo-symbol">
-
-                U
-
-            </div>
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     ABOUT INTRO
-====================================================== -->
-
-<section class="about-intro">
-
-    <div class="section-container">
-
-
-        <div class="about-intro-grid reveal">
-
-
-            <div class="about-intro-heading">
-
-                <span class="section-eyebrow">
-
-                    داستان ما
-
-                </span>
-
-
-                <h2>
-
-                    بیشتر از یک فروشگاه،
-
-                    <span>
-                        یک انتخاب مطمئن
-                    </span>
-
-                </h2>
-
-            </div>
-
-
-            <div class="about-intro-text">
-
-                <p>
-
-                    در یونیکس شاپ تلاش می‌کنیم انتخاب محصولات
-                    دیجیتال را برای مشتریان ساده‌تر کنیم.
-
-                </p>
-
-
-                <p>
-
-                    از لپ‌تاپ و مانیتور گرفته تا لوازم جانبی،
-                    محصولات متنوعی را در اختیار شما قرار می‌دهیم
-                    تا بتوانید بر اساس نیاز و بودجه خود انتخاب مناسبی داشته باشید.
-
-                </p>
-
-
-                <p>
-
-                    تمرکز ما تنها روی فروش محصول نیست؛
-                    بلکه ارائه اطلاعات مناسب، قیمت‌گذاری شفاف
-                    و ایجاد ارتباط مناسب با مشتری بخش مهمی از
-                    فعالیت یونیکس شاپ است.
-
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     VALUES
-====================================================== -->
-
-<section class="about-values">
-
-    <div class="section-container">
-
-
-        <div class="section-heading reveal">
-
+    <section class="ab-hero">
+        <div class="ab-wrap ab-hero-grid">
             <div>
-
-                <span class="section-eyebrow">
-
-                    چرا یونیکس شاپ؟
-
-                </span>
-
-
-                <h2 class="section-title">
-
-                    چیزهایی که برای ما
-
-                    <span>
-                        مهم هستند
-                    </span>
-
-                </h2>
-
+                <span class="ab-kicker">درباره یونیکس شاپ</span>
+                <h1>تکنولوژی، ساده‌تر از همیشه؛<span>انتخابی هوشمندانه‌تر</span></h1>
+                <p class="ab-hero-copy">در یونیکس شاپ تلاش می‌کنیم مسیر انتخاب محصولات دیجیتال را روشن‌تر کنیم؛ با معرفی محصولات، ارائه اطلاعات قابل بررسی و ارتباط مستقیم برای راهنمایی و خرید.</p>
+                <div class="ab-actions">
+                    <a class="ab-btn ab-btn-primary" href="products.html">دیدن محصولات <span>←</span></a>
+                    <a class="ab-btn ab-btn-ghost" href="contact.html">با ما در ارتباط باشید</a>
+                </div>
             </div>
 
+            <div class="ab-hero-art" aria-hidden="true">
+                <div class="ab-device">
+                    <div class="ab-device-screen"><div class="ab-device-logo">U</div></div>
+                    <div class="ab-device-base"></div>
+                </div>
+                <div class="ab-float ab-float-one"><b>✦</b><span>انتخاب آگاهانه</span></div>
+                <div class="ab-float ab-float-two"><b>⌁</b><span>مشاوره و ارتباط مستقیم</span></div>
+            </div>
         </div>
-
-
-        <div class="about-values-grid">
-
-
-            <!-- Value 1 -->
-
-            <article class="about-value-card reveal">
-
-                <div class="about-value-number"
-                     aria-hidden="true">
-
-                    ۰۱
-
-                </div>
-
-
-                <div class="about-value-icon"
-                     aria-hidden="true">
-
-                    ✓
-
-                </div>
-
-
-                <h3>
-
-                    انتخاب آگاهانه
-
-                </h3>
-
-
-                <p>
-
-                    تلاش می‌کنیم اطلاعات محصولات را
-                    به شکلی ساده و قابل فهم در اختیار شما قرار دهیم.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- Value 2 -->
-
-            <article class="about-value-card reveal reveal-delay-1">
-
-                <div class="about-value-number"
-                     aria-hidden="true">
-
-                    ۰۲
-
-                </div>
-
-
-                <div class="about-value-icon"
-                     aria-hidden="true">
-
-                    ◇
-
-                </div>
-
-
-                <h3>
-
-                    کیفیت و تنوع
-
-                </h3>
-
-
-                <p>
-
-                    مجموعه‌ای از لپ‌تاپ‌ها، مانیتورها و
-                    لوازم جانبی را برای نیازهای مختلف ارائه می‌کنیم.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- Value 3 -->
-
-            <article class="about-value-card reveal reveal-delay-2">
-
-                <div class="about-value-number"
-                     aria-hidden="true">
-
-                    ۰۳
-
-                </div>
-
-
-                <div class="about-value-icon"
-                     aria-hidden="true">
-
-                    ↗
-
-                </div>
-
-
-                <h3>
-
-                    ارتباط با مشتری
-
-                </h3>
-
-
-                <p>
-
-                    پاسخ‌گویی و ارتباط مستقیم با مشتری
-                    بخش مهمی از تجربه یونیکس شاپ است.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- Value 4 -->
-
-            <article class="about-value-card reveal reveal-delay-3">
-
-                <div class="about-value-number"
-                     aria-hidden="true">
-
-                    ۰۴
-
-                </div>
-
-
-                <div class="about-value-icon"
-                     aria-hidden="true">
-
-                    $
-
-                </div>
-
-
-                <h3>
-
-                    قیمت شفاف
-
-                </h3>
-
-
-                <p>
-
-                    هدف ما ارائه قیمت‌های مشخص و قابل بررسی
-                    برای محصولات موجود در مجموعه است.
-
-                </p>
-
-            </article>
-
-
+    </section>
+
+    <section class="ab-stats" aria-label="معرفی فروشگاه">
+        <div class="ab-wrap ab-stats-grid">
+            <div class="ab-stat"><span class="ab-stat-icon">⌖</span><div><strong>ارومیه</strong><small>محل فعالیت فروشگاه</small></div></div>
+            <div class="ab-stat"><span class="ab-stat-icon">▣</span><div><strong>محصولات دیجیتال</strong><small>لپ‌تاپ و تجهیزات جانبی</small></div></div>
+            <div class="ab-stat"><span class="ab-stat-icon">✓</span><div><strong>اطلاعات شفاف</strong><small>برای انتخاب بهتر</small></div></div>
+            <div class="ab-stat"><span class="ab-stat-icon">↗</span><div><strong>ارتباط مستقیم</strong><small>پاسخ‌گویی و راهنمایی</small></div></div>
         </div>
+    </section>
 
-    </div>
+    <section class="ab-section">
+        <div class="ab-wrap ab-story">
+            <aside class="ab-story-aside">
+                <small>نگاه ما به خرید تکنولوژی</small>
+                <strong>خرید خوب، از شناخت درست شروع می‌شود.</strong>
+                <p>هدف ما این است که پیش از تصمیم‌گیری، تصویر روشن‌تری از گزینه‌های پیش رو داشته باشید.</p>
+            </aside>
 
-</section>
+            <div class="ab-story-copy">
+                <span class="ab-eyebrow">داستان یونیکس شاپ</span>
+                <h2>فقط معرفی محصول نیست؛<br><span>کمک به انتخاب درست است.</span></h2>
+                <p>یونیکس شاپ با تمرکز بر محصولات دیجیتال، بستری برای آشنایی و بررسی گزینه‌های مختلف فراهم کرده است. از لپ‌تاپ‌های مناسب کار و تحصیل تا مانیتورها و لوازم جانبی، تلاش می‌کنیم اطلاعات موردنیاز برای یک انتخاب متناسب با نیاز و بودجه را در دسترس قرار دهیم.</p>
+                <p>ما باور داریم انتخاب یک محصول زمانی ارزشمندتر می‌شود که مشخصات آن قابل فهم باشد، قیمت و موجودی به‌روز ارائه شود و مشتری بتواند پیش از خرید، پرسش‌های خود را مستقیم مطرح کند.</p>
+                <div class="ab-story-note">
+                    <b>✦</b>
+                    <span>به همین دلیل سایت یونیکس شاپ برای معرفی محصولات و ارتباط با فروشگاه طراحی شده است؛ برای بررسی جزئیات و خرید، کافی است با ما تماس بگیرید.</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section class="ab-section ab-section-soft">
+        <div class="ab-wrap">
+            <div class="ab-heading">
+                <span class="ab-eyebrow">اصول کاری ما</span>
+                <h2>چه چیزهایی برای ما <span>اهمیت دارد؟</span></h2>
+                <p>تجربه‌ای روشن‌تر و مطمئن‌تر در مسیر انتخاب و خرید محصولات دیجیتال.</p>
+            </div>
 
+            <div class="ab-values">
+                <article class="ab-value"><span class="ab-value-icon">⌕</span><h3>انتخاب آگاهانه</h3><p>ارائه اطلاعات کاربردی و قابل فهم برای مقایسه و تصمیم‌گیری بهتر.</p></article>
+                <article class="ab-value"><span class="ab-value-icon">◇</span><h3>تنوع محصولات</h3><p>معرفی لپ‌تاپ، مانیتور و تجهیزات جانبی برای نیازهای متنوع.</p></article>
+                <article class="ab-value"><span class="ab-value-icon">☏</span><h3>ارتباط مستقیم</h3><p>امکان تماس با فروشگاه برای دریافت اطلاعات و راهنمایی بیشتر.</p></article>
+                <article class="ab-value"><span class="ab-value-icon">✓</span><h3>شفافیت اطلاعات</h3><p>تلاش برای نمایش قیمت‌ها و موجودی به‌روز و مشخصات محصولات.</p></article>
+            </div>
+        </div>
+    </section>
 
-<!-- =====================================================
-     WHAT WE OFFER
-====================================================== -->
+    <section class="ab-section">
+        <div class="ab-wrap">
+            <div class="ab-heading">
+                <span class="ab-eyebrow">حوزه فعالیت</span>
+                <h2>برای دنیای دیجیتال <span>شما</span></h2>
+                <p>محصولات متنوع را بررسی کنید و برای انتخاب مناسب‌تر با ما در ارتباط باشید.</p>
+            </div>
 
-<section class="about-offer">
-
-    <div class="section-container">
-
-
-        <div class="about-offer-card reveal">
-
-
-            <div class="about-offer-content">
-
-
-                <span class="section-eyebrow">
-
-                    محصولات ما
-
-                </span>
-
-
-                <h2>
-
-                    برای نیازهای مختلف
-
-                    <span>
-                        دیجیتال شما
-                    </span>
-
-                </h2>
-
-
-                <p>
-
-                    از سیستم‌های قابل حمل برای کار و تحصیل
-                    تا تجهیزات جانبی و سرگرمی،
-                    مجموعه یونیکس شاپ برای انتخاب‌های مختلف طراحی شده است.
-
-                </p>
-
-
-                <a href="products.html"
-                   class="about-offer-link">
-
-                    مشاهده محصولات
-
-                    <span aria-hidden="true">
-                        ←
-                    </span>
-
+            <div class="ab-catalog">
+                <a class="ab-category" href="category/laptop/index.html">
+                    <span class="ab-category-icon">▰</span>
+                    <span><strong>لپ‌تاپ</strong><small>مدل‌های متنوع برای کار، تحصیل و استفاده روزمره</small></span>
+                    <em>←</em>
                 </a>
-
+                <a class="ab-category" href="category/monitor/index.html">
+                    <span class="ab-category-icon">▣</span>
+                    <span><strong>مانیتور</strong><small>نمایشگرهای مناسب کاربری‌های مختلف</small></span>
+                    <em>←</em>
+                </a>
+                <a class="ab-category" href="category/accessories/index.html">
+                    <span class="ab-category-icon">⌘</span>
+                    <span><strong>لوازم جانبی</strong><small>تجهیزات کاربردی برای تکمیل سیستم شما</small></span>
+                    <em>←</em>
+                </a>
+                <a class="ab-category" href="products.html">
+                    <span class="ab-category-icon">✧</span>
+                    <span><strong>تجهیزات گیمینگ</strong><small>لوازم و تجهیزات مرتبط با سرگرمی و بازی</small></span>
+                    <em>←</em>
+                </a>
             </div>
-
-
-            <div class="about-offer-categories">
-
-                <span>
-                    لپ‌تاپ
-                </span>
-
-                <span>
-                    مانیتور
-                </span>
-
-                <span>
-                    ماوس
-                </span>
-
-                <span>
-                    لوازم جانبی
-                </span>
-
-                <span>
-                    تجهیزات گیمینگ
-                </span>
-
-            </div>
-
-
         </div>
+    </section>
 
-    </div>
+    <section class="ab-section ab-section-soft">
+        <div class="ab-wrap ab-location">
+            <div>
+                <span class="ab-eyebrow">فروشگاه حضوری</span>
+                <h2>از نزدیک با ما آشنا شوید</h2>
+                <p>یونیکس شاپ در ارومیه، آماده پاسخ‌گویی به پرسش‌های شما درباره محصولات و راهنمایی برای خرید است.</p>
 
-</section>
-
-
-
-<!-- =====================================================
-     LOCATION
-====================================================== -->
-
-<section class="about-location">
-
-    <div class="section-container">
-
-
-        <div class="about-location-grid reveal">
-
-
-            <div class="about-location-content">
-
-                <span class="section-eyebrow">
-
-                    محل فعالیت
-
-                </span>
-
-
-                <h2>
-
-                    همراه شما در
-
-                    <span>
-                        ارومیه
-                    </span>
-
-                </h2>
-
-
-                <p>
-
-                    یونیکس شاپ در ارومیه، آذربایجان غربی
-                    فعالیت می‌کند و آماده ارائه اطلاعات و
-                    راهنمایی درباره محصولات دیجیتال است.
-
-                </p>
-
-
-                <div class="about-location-address">
-
-                    <span aria-hidden="true">
-                        ⌖
-                    </span>
-
-                    <div>
-
-                        <strong>
-
-                            ارومیه، آذربایجان غربی
-
-                        </strong>
-
-                        <small>
-
-                            ایران
-
-                        </small>
-
-                    </div>
-
+                <div class="ab-address">
+                    <b>⌖</b>
+                    <span>ارومیه، خیابان امام، مجتمع تجاری فیلیپس، طبقه زیر همکف، پلاک ۲۳</span>
                 </div>
 
-
-                <div class="about-location-actions" aria-label="گزینه‌های نقشه فروشگاه">
-
-                    <a
-                        href="https://www.google.com/maps/dir/?api=1&amp;destination=37.547843,45.069263"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="map-button-primary"
-                        aria-label="مسیریابی تا فروشگاه یونیکس در Google Maps"
-                    >
-                        <span aria-hidden="true">🧭</span>
-                        مسیریابی تا فروشگاه
-                    </a>
-
-                    <a
-                        href="https://www.google.com/maps/search/?api=1&amp;query=37.547843,45.069263"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="map-button-secondary"
-                        aria-label="مشاهده موقعیت فروشگاه یونیکس در Google Maps"
-                    >
-                        <span aria-hidden="true">📍</span>
-                        مشاهده روی نقشه
-                    </a>
-
+                <div class="ab-location-actions">
+                    <a class="ab-map-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=37.547843,45.069263" target="_blank" rel="noopener noreferrer">مسیریابی تا فروشگاه ←</a>
+                    <a class="ab-map-secondary" href="contact.html">اطلاعات تماس</a>
                 </div>
-
-                <div class="about-coordinates" aria-label="مختصات فروشگاه">
-                    37.547843, 45.069263
-                </div>
-
             </div>
 
-
-            <div class="about-location-visual"
-                 aria-hidden="true">
-
-                <div class="location-grid"></div>
-
-                <div class="location-marker">
-
-                    <span>
-                        U
-                    </span>
-
-                </div>
-
+            <div class="ab-map" aria-label="نمایش گرافیکی موقعیت فروشگاه">
+                <div class="ab-map-pin"><span>U</span></div>
+                <span class="ab-map-label">یونیکس شاپ · ارومیه</span>
             </div>
-
-
         </div>
+    </section>
 
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     CONTACT CTA
-====================================================== -->
-
-<section class="contact-section">
-
-    <div class="section-container">
-
-
-        <div class="contact-card reveal">
-
-
-            <div class="contact-glow"
-                 aria-hidden="true"></div>
-
-
-            <div class="contact-content">
-
-
-                <span class="section-eyebrow">
-
-                    در ارتباط باشیم
-
-                </span>
-
-
-                <h2>
-
-                    سوالی دارید؟
-
-                    <span>
-                        با ما صحبت کنید.
-                    </span>
-
-                </h2>
-
-
-                <p>
-
-                    برای دریافت اطلاعات بیشتر درباره محصولات
-                    و انتخاب محصول مناسب با ما در ارتباط باشید.
-
-                </p>
-
-
-                <div class="contact-actions">
-
-
-                    <a href="contact.html"
-                       class="contact-primary">
-
-                        تماس با ما
-
-                        <span aria-hidden="true">
-                            ←
-                        </span>
-
-                    </a>
-
-
-                    <a href="products.html"
-                       class="contact-secondary">
-
-                        مشاهده محصولات
-
-                    </a>
-
-
-                </div>
-
-
+    <section class="ab-cta">
+        <div class="ab-wrap ab-cta-inner">
+            <div>
+                <h2>برای انتخاب بهتر، کنار شما هستیم.</h2>
+                <p>محصولات را ببینید یا برای دریافت راهنمایی با ما تماس بگیرید.</p>
             </div>
-
-
-            <div class="contact-decoration"
-                 aria-hidden="true">
-
-                <div class="contact-ring ring-a"></div>
-
-                <div class="contact-ring ring-b"></div>
-
-                <div class="contact-symbol">
-
-                    U
-
-                </div>
-
-            </div>
-
-
+            <a class="ab-btn" href="contact.html">ارتباط با یونیکس شاپ <span>←</span></a>
         </div>
-
-    </div>
-
-</section>
-
+    </section>
 
 </main>
 
-
-
-<!-- =====================================================
-     FOOTER
-====================================================== -->
-
-<footer class="site-footer">
-
-    <div class="section-container">
-
-
-        <div class="footer-content">
-
-
-            <!-- Footer brand -->
-
-            <div class="footer-brand">
-
-                <a href="index.html"
-                   class="footer-logo"
-                   aria-label="صفحه اصلی یونیکس شاپ">
-
-                    <img src="images/logo.png"
-                         alt="یونیکس شاپ">
-
-                </a>
-
-
-                <p>
-
-                    فروشگاه محصولات دیجیتال
-                    در ارومیه
-
-                </p>
-
-            </div>
-
-
-            <!-- Footer links -->
-
-            <nav class="footer-links"
-                 aria-label="لینک‌های پایین سایت">
-
-                <a href="index.html">
-
-                    خانه
-
-                </a>
-
-                <a href="products.html">
-
-                    محصولات
-
-                </a>
-
-                <a href="about.html"
-                   aria-current="page">
-
-                    درباره ما
-
-                </a>
-
-                <a href="contact.html">
-
-                    تماس با ما
-
-                </a>
-
-            </nav>
-
-
+<footer class="footer">
+    <div class="wrap footer-main">
+        <div class="footer-brand">
+            <a class="brand footer-logo" href="index.html">
+                <img src="images/logo.png" alt="یونیکس شاپ">
+                <span> یونیکس <span class="brand-accent"> شاپ </span><small>دنیای انتخاب هوشمند</small></span>
+            </a>
+            <p>انتخاب و بررسی لپ‌تاپ، مانیتور و محصولات دیجیتال؛ ساده‌تر و آگاهانه‌تر.</p>
+            <span class="footer-city">⌖ ارومیه، آذربایجان غربی</span>
         </div>
 
-
-        <div class="footer-bottom">
-
-            <span>
-
-                © یونیکس شاپ
-
-            </span>
-
-            <span>
-
-                تمامی حقوق محفوظ است.
-
-            </span>
-
+        <div class="footer-column">
+            <h3>دسترسی سریع</h3>
+            <a href="index.html#home">صفحه اصلی</a>
+            <a href="index.html#categories">دسته‌بندی محصولات</a>
+            <a href="products.html">همه محصولات</a>
+            <a href="compare.html">مقایسه محصولات</a>
         </div>
 
+        <div class="footer-column">
+            <h3>دسته‌بندی‌ها</h3>
+            <a href="category/laptop/index.html">لپ‌تاپ</a>
+            <a href="category/monitor/index.html">مانیتور</a>
+            <a href="category/accessories/index.html">لوازم جانبی</a>
+            <a href="products.html?finder=1">راهنمای انتخاب</a>
+        </div>
 
+        <div class="footer-column footer-contact">
+            <h3>ارتباط با ما</h3>
+            <a href="tel:+984432222124">۰۴۴-۳۲۲۲۲۱۲۴</a>
+            <a href="tel:+989384081327">۰۹۳۸-۴۰۸-۱۳۲۷</a>
+            <a href="mailto:info@unix-shop.ir">info@unix-shop.ir</a>
+            <p>ارومیه، خیابان امام، مجتمع تجاری فیلیپس، طبقه زیر همکف، پلاک ۲۳</p>
+        </div>
     </div>
 
+    <div class="wrap footer-bottom">
+        <span>© ۱۴۰۵ یونیکس شاپ — تمامی حقوق محفوظ است.</span>
+        <span>ساخته‌شده برای انتخاب بهتر <b>✦</b></span>
+    </div>
 </footer>
 
+<script src="js/main.js?v=2.0.0"></script>
 
+<nav class="mobile-bottom-nav" aria-label="دسترسی سریع">
+    <a class="mobile-bottom-link" href="index.html#home"><span>⌂</span><small>خانه</small></a>
+    <a class="mobile-bottom-link" href="products.html"><span>▦</span><small>محصولات</small></a>
+    <a class="mobile-bottom-link" href="products.html?finder=1"><span>✦</span><small>انتخاب</small></a>
+    <a class="mobile-bottom-link" href="compare.html"><span>⇄</span><small>مقایسه</small></a>
+    <a class="mobile-bottom-link" href="contact.html"><span>⌁</span><small>تماس</small></a>
+</nav>
 
-<script src="js/main.js?v=1.6.0"></script>
+<button class="back-to-top" id="backToTop" type="button" aria-label="بازگشت به بالای صفحه">↑</button>
+
+<script>
+    (function () {
+        const root = document.documentElement;
+        const toggle = document.querySelector('.theme-toggle');
+
+        function setTheme(mode, save) {
+            root.setAttribute('data-theme', mode);
+
+            if (save) {
+                try {
+                    localStorage.setItem('unix-shop-theme', mode);
+                } catch (e) {}
+            }
+
+            if (toggle) {
+                const dark = mode === 'dark';
+                toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+                toggle.setAttribute('aria-label', dark ? 'فعال کردن حالت روشن' : 'فعال کردن حالت تاریک');
+            }
+        }
+
+        setTheme(
+            root.getAttribute('data-theme') ||
+            (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
+            false
+        );
+
+        if (toggle) {
+            toggle.addEventListener('click', () => {
+                setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+            });
+        }
+
+        const submit = document.querySelector('.search-submit');
+        const input = document.getElementById('homeSearchInput');
+
+        if (submit && input) {
+            submit.addEventListener('click', () => {
+                input.focus();
+                input.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        }
+    })();
+</script>
 
 </body>
-
 </html>

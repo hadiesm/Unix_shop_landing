@@ -2,6 +2,7 @@
 <html lang="fa" dir="rtl">
 
 <head>
+<script>(function(){try{var s=localStorage.getItem('unix-shop-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
 
     <meta charset="UTF-8">
 
@@ -14,10 +15,11 @@
     <link rel="stylesheet"
           href="css/style.css?v=1.7.0">
 
-    <link rel="icon" href="images/favicon.ico" sizes="any">
+    <link rel="icon" href="images/Favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="images/Favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/Favicon/favicon-16x16.png">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/Favicon/apple-touch-icon.png">
 
 <script type="application/ld+json">
 {
@@ -121,10 +123,152 @@
             }
         }
     </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/shared-layout.css?v=1.0.2">
+
+<style id="contact-page-v2-styles">
+.contact-page-v2{--cv-bg:#07111f;--cv-panel:#0c1b2d;--cv-panel-2:#10243a;--cv-text:#f7fbff;--cv-muted:#9fb0c4;--cv-line:rgba(148,163,184,.17);--cv-cyan:#4fd1ff;--cv-purple:#8b5cf6;background:var(--cv-bg);color:var(--cv-text);overflow:hidden}
+.contact-container-v2{width:min(1200px,calc(100% - 48px));margin:0 auto}
+.contact-hero-v2{position:relative;isolation:isolate;padding:154px 0 92px;background:radial-gradient(ellipse at 18% 50%,rgba(139,92,246,.2),transparent 35%),radial-gradient(ellipse at 85% 10%,rgba(79,209,255,.15),transparent 32%),linear-gradient(145deg,#07111f 0%,#0b1a2c 55%,#101b36 100%)}
+.contact-hero-v2:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.17;background-image:linear-gradient(rgba(148,163,184,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.12) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,transparent,#000 65%)}
+.contact-hero-v2 .contact-container-v2{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:60px}
+.contact-kicker{display:inline-flex;align-items:center;gap:10px;color:#73dfff;font-size:13px;font-weight:800;letter-spacing:.1px}
+.contact-kicker i{width:25px;height:2px;border-radius:9px;background:linear-gradient(90deg,#8b5cf6,#4fd1ff)}
+.contact-hero-copy h1{margin:20px 0 18px;font-size:clamp(42px,5.2vw,68px);line-height:1.28;letter-spacing:-2px;font-weight:900;color:#fff}
+.contact-hero-copy h1 span{background:linear-gradient(90deg,#54d8ff,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact-hero-copy>p{max-width:570px;color:#b4c3d4;font-size:16px;line-height:2.15}
+.contact-hero-actions{display:flex;align-items:center;gap:13px;margin-top:30px}
+.contact-primary-action,.contact-secondary-action{min-height:50px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:18px;border-radius:14px;font-size:14px;font-weight:800;transition:.25s ease}
+.contact-primary-action{background:linear-gradient(110deg,#8b5cf6,#477df4 60%,#18b9d8);color:white;box-shadow:0 12px 28px rgba(79,117,245,.22)}
+.contact-primary-action:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(79,117,245,.32)}
+.contact-secondary-action{border:1px solid rgba(148,163,184,.3);color:#e4edf7;background:rgba(255,255,255,.035)}
+.contact-secondary-action:hover{border-color:#64d5f6;background:rgba(79,209,255,.08)}
+.contact-trust-line{display:flex;align-items:center;gap:10px;margin-top:30px;color:#a8b8cb;font-size:12px}
+.contact-trust-line b{color:#e8f2fc;font-weight:700}
+.contact-live-dot,.hours-status i{width:8px;height:8px;border-radius:50%;background:#35d39a;box-shadow:0 0 0 5px rgba(53,211,154,.12)}
+.contact-hero-art{position:relative;min-height:350px;display:grid;place-items:center}
+.contact-orbit{position:absolute;border:1px solid rgba(111,199,255,.18);border-radius:50%;transform:rotate(-24deg)}
+.contact-orbit-one{width:390px;height:230px}
+.contact-orbit-two{width:310px;height:310px;border-color:rgba(167,139,250,.2)}
+.contact-glass-card{position:relative;z-index:2;width:min(330px,82%);min-height:265px;padding:24px;border-radius:27px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:0 28px 80px rgba(0,0,0,.28);backdrop-filter:blur(18px);transform:rotate(-5deg)}
+.contact-glass-top{display:flex;align-items:center;gap:9px;color:#c5d6e8;font-size:10px;font-weight:900;letter-spacing:2px}
+.contact-glass-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#8b5cf6,#16b9d8);color:white;font-size:18px}
+.contact-glass-top i{margin-right:auto;width:7px;height:7px;border-radius:50%;background:#38dba4;box-shadow:0 0 0 5px rgba(56,219,164,.12)}
+.contact-glass-title{margin-top:28px;font-size:29px;line-height:1.7;font-weight:500;color:#e8f4ff}
+.contact-glass-title strong{color:#70dfff;font-weight:900}
+.contact-glass-bottom{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
+.contact-glass-bottom span{padding:7px 10px;border-radius:20px;background:rgba(255,255,255,.09);color:#d4e3f1;font-size:10px}
+.contact-floating-chip{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;padding:12px 16px;border-radius:14px;background:rgba(12,27,45,.88);border:1px solid rgba(148,163,184,.23);box-shadow:0 12px 30px rgba(0,0,0,.2);color:#6cddff;font-size:17px}
+.contact-floating-chip b{font-size:11px;color:#e4edf7}
+.chip-phone{top:36px;right:0}.chip-message{bottom:34px;left:0}
+.contact-main-v2{padding:88px 0 96px;background:var(--cv-bg)}
+.contact-section-heading{text-align:center;margin-bottom:42px}
+.contact-section-heading h2{margin:13px 0 8px;font-size:clamp(27px,3.2vw,40px);font-weight:900;letter-spacing:-1px}
+.contact-section-heading h2 span,.contact-location-copy h2 span{color:#63d5f7}
+.contact-section-heading>p{color:var(--cv-muted);font-size:14px}
+.contact-grid-v2{display:grid;grid-template-columns:.92fr 1.08fr;gap:24px;align-items:stretch}
+.contact-details-v2{display:flex;flex-direction:column;gap:13px}
+.contact-detail-card{display:flex;align-items:center;gap:15px;min-height:92px;padding:17px 19px;border:1px solid var(--cv-line);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));transition:transform .25s,border-color .25s,background .25s}
+a.contact-detail-card:hover{transform:translateY(-3px);border-color:rgba(79,209,255,.48);background:rgba(79,209,255,.07)}
+.contact-detail-featured{background:linear-gradient(110deg,rgba(139,92,246,.19),rgba(79,209,255,.1));border-color:rgba(117,153,255,.3)}
+.contact-detail-icon{flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:rgba(79,209,255,.1);color:#6cddff;font-size:22px}
+.contact-detail-featured .contact-detail-icon{background:linear-gradient(135deg,#8b5cf6,#16b9d8);color:white}
+.contact-detail-text{min-width:0;display:flex;flex-direction:column;gap:3px}
+.contact-detail-text small,.contact-hours-v2 small{color:#91a6bd;font-size:11px}
+.contact-detail-text strong{font-size:15px;font-weight:800;color:var(--cv-text);overflow-wrap:anywhere}
+.contact-detail-text em{font-size:10px;font-style:normal;color:#8ea2b8}
+.contact-detail-arrow{margin-right:auto;color:#6dd8f6;font-size:20px}
+.contact-hours-v2{display:flex;align-items:center;gap:14px;padding:19px;border-radius:18px;background:rgba(53,211,154,.065);border:1px solid rgba(53,211,154,.18)}
+.hours-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:14px;background:rgba(53,211,154,.12);color:#53dfa9;font-size:25px}
+.contact-hours-v2>div:nth-child(2){display:flex;flex-direction:column;gap:2px}
+.contact-hours-v2 strong{font-size:13px;color:var(--cv-text)}
+.contact-hours-v2 span:not(.hours-status){font-size:11px;color:#9fb0c4}
+.hours-status{margin-right:auto;display:flex;align-items:center;gap:8px;color:#65d9aa;font-size:10px;white-space:nowrap}
+.hours-status i{width:6px;height:6px}
+.contact-form-panel-v2{padding:30px;border:1px solid var(--cv-line);border-radius:24px;background:linear-gradient(145deg,#10243a,#0b1b2e);box-shadow:0 24px 60px rgba(0,0,0,.16)}
+.contact-form-heading-v2{display:flex;align-items:center;gap:13px}
+.contact-form-mark{width:47px;height:47px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,#8b5cf6,#16b9d8);font-size:22px;color:white}
+.contact-form-heading-v2 small{color:#76dafa;font-size:11px;font-weight:700}
+.contact-form-heading-v2 h3{margin-top:2px;font-size:23px;font-weight:900;color:#fff}
+.contact-form-intro-v2{margin:13px 0 23px;color:#9fb0c4;font-size:12px;line-height:1.9}
+.contact-form-v2 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-form-v2 .form-group{display:flex;flex-direction:column;gap:8px;margin-bottom:15px}
+.contact-form-v2 label{font-size:12px;font-weight:700;color:#dce8f5}
+.contact-form-v2 label span{color:#8197ad;font-weight:400}
+.contact-form-v2 input,.contact-form-v2 textarea{width:100%;border:1px solid rgba(148,163,184,.2);border-radius:12px;background:rgba(4,14,26,.55);color:#f7fbff;padding:13px 14px;font:inherit;font-size:12px;outline:none;transition:border-color .2s,box-shadow .2s}
+.contact-form-v2 input{height:47px}
+.contact-form-v2 textarea{resize:vertical;min-height:120px;line-height:1.9}
+.contact-form-v2 input::placeholder,.contact-form-v2 textarea::placeholder{color:#657b91}
+.contact-form-v2 input:focus,.contact-form-v2 textarea:focus{border-color:#4fcdf4;box-shadow:0 0 0 3px rgba(79,209,255,.1)}
+.contact-form-v2 .contact-submit{width:100%;min-height:50px;display:flex;align-items:center;justify-content:center;gap:15px;border:0;border-radius:13px;background:linear-gradient(100deg,#8b5cf6,#477df4 60%,#18b9d8);color:#fff;font-family:inherit;font-size:13px;font-weight:900;cursor:pointer;transition:transform .2s,filter .2s}
+.contact-form-v2 .contact-submit:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.contact-form-note{display:block;margin-top:13px;text-align:center;color:#72889f;font-size:10px}
+.contact-form-v2 .form-message{margin-top:12px;color:#7ee3b8;font-size:12px}
+.contact-location-v2{padding:0 0 96px;background:var(--cv-bg)}
+.contact-location-card-v2{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:center;padding:36px;border-radius:28px;border:1px solid var(--cv-line);background:linear-gradient(120deg,#0d1d31,#101b34 65%,#132541);overflow:hidden}
+.contact-location-copy h2{margin:15px 0 12px;font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1.5}
+.contact-location-copy>p{max-width:480px;color:#9fb0c4;font-size:13px;line-height:2.1}
+.contact-location-address{display:flex;align-items:flex-start;gap:12px;margin:22px 0}
+.contact-location-address>span{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:12px;background:rgba(79,209,255,.1);color:#69dcff;font-size:20px}
+.contact-location-address div{display:flex;flex-direction:column;gap:4px}
+.contact-location-address small{color:#829ab1;font-size:10px}
+.contact-location-address strong{color:#e6f0fa;font-size:12px;line-height:1.9}
+.contact-map-visual{position:relative;min-height:310px;display:block;overflow:hidden;border-radius:21px;border:1px solid rgba(135,177,207,.18);background-color:#142c3d;background-image:linear-gradient(30deg,transparent 47%,rgba(89,178,185,.14) 48%,rgba(89,178,185,.14) 51%,transparent 52%),linear-gradient(120deg,transparent 45%,rgba(89,178,185,.13) 46%,rgba(89,178,185,.13) 49%,transparent 50%),radial-gradient(ellipse at 50% 50%,#23475a,#142d40 72%)}
+.map-grid-pattern{position:absolute;inset:0;opacity:.4;background-image:linear-gradient(rgba(146,201,203,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(146,201,203,.12) 1px,transparent 1px);background-size:36px 36px;transform:rotate(-12deg) scale(1.3)}
+.map-route-line{position:absolute;width:140%;height:70px;top:42%;left:-15%;border-top:5px solid rgba(79,209,255,.65);border-bottom:5px solid rgba(79,209,255,.28);transform:rotate(-23deg);border-radius:50%}
+.map-pin-pulse{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;display:grid;place-items:center;border-radius:50%;background:rgba(79,209,255,.14);border:1px solid rgba(79,209,255,.42);box-shadow:0 0 0 15px rgba(79,209,255,.06)}
+.map-pin-pulse span{width:39px;height:39px;display:grid;place-items:center;border-radius:50% 50% 50% 8px;transform:rotate(-45deg);background:linear-gradient(135deg,#8b5cf6,#12bdd7);color:#fff;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.map-label-card{position:absolute;top:calc(42% + 53px);left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:2px;min-width:185px;padding:11px 15px;border-radius:12px;background:rgba(7,17,31,.9);border:1px solid rgba(255,255,255,.15);text-align:center;box-shadow:0 10px 25px rgba(0,0,0,.2)}
+.map-label-card b{font-size:12px;color:#fff}.map-label-card small{font-size:9px;color:#9eb3c6}
+.map-open-label{position:absolute;bottom:15px;left:15px;padding:9px 13px;border-radius:10px;background:rgba(7,17,31,.8);color:#dff7ff;font-size:10px}
+.map-open-label b{margin-right:8px;color:#66dfff}
+@media(max-width:900px){.contact-hero-v2 .contact-container-v2{gap:20px}.contact-hero-art{min-height:300px}.contact-grid-v2{grid-template-columns:1fr}.contact-location-card-v2{grid-template-columns:1fr}.contact-location-copy>p{max-width:700px}}
+@media(max-width:620px){.contact-container-v2{width:calc(100% - 30px)}.contact-hero-v2{padding:125px 0 55px}.contact-hero-v2 .contact-container-v2{grid-template-columns:1fr;gap:16px}.contact-hero-copy h1{font-size:43px;letter-spacing:-1.5px}.contact-hero-copy>p{font-size:13px}.contact-hero-actions{gap:9px}.contact-primary-action,.contact-secondary-action{min-height:47px;padding:0 15px;font-size:12px}.contact-trust-line{flex-wrap:wrap;margin-top:22px}.contact-hero-art{min-height:260px}.contact-glass-card{min-height:220px;width:260px;padding:19px}.contact-glass-title{font-size:24px;margin-top:18px}.contact-orbit-one{width:300px;height:190px}.contact-orbit-two{width:245px;height:245px}.chip-phone{top:5px;right:0}.chip-message{bottom:7px;left:0}.contact-floating-chip{padding:9px 12px}.contact-main-v2{padding:58px 0}.contact-section-heading{margin-bottom:28px}.contact-section-heading h2{font-size:27px}.contact-section-heading>p{font-size:12px}.contact-detail-card{padding:14px;min-height:82px;gap:11px}.contact-detail-icon{width:41px;height:41px;flex-basis:41px}.contact-detail-text strong{font-size:13px}.contact-detail-text em{font-size:9px}.contact-hours-v2{padding:14px;gap:10px}.hours-status{font-size:9px}.contact-form-panel-v2{padding:20px 16px;border-radius:20px}.contact-form-heading-v2 h3{font-size:20px}.contact-form-v2 .form-row{grid-template-columns:1fr;gap:0}.contact-location-v2{padding-bottom:65px}.contact-location-card-v2{padding:22px 17px;gap:22px;border-radius:22px}.contact-location-copy h2{font-size:28px}.contact-location-copy>p{font-size:12px}.contact-map-visual{min-height:240px}}
+html[data-theme="light"] .contact-page-v2{--cv-bg:#f3f7fc;--cv-panel:#fff;--cv-panel-2:#fff;--cv-text:#142238;--cv-muted:#64748b;--cv-line:rgba(100,116,139,.18);background:#f3f7fc;color:#142238}
+html[data-theme="light"] .contact-hero-v2{background:radial-gradient(ellipse at 18% 50%,rgba(139,92,246,.13),transparent 35%),radial-gradient(ellipse at 85% 10%,rgba(79,209,255,.17),transparent 32%),linear-gradient(145deg,#f8fbff,#eaf3ff 60%,#f1edff)}
+html[data-theme="light"] .contact-hero-v2:before{opacity:.35;background-image:linear-gradient(rgba(71,85,105,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(71,85,105,.1) 1px,transparent 1px)}
+html[data-theme="light"] .contact-hero-copy h1{color:#142238}
+html[data-theme="light"] .contact-hero-copy>p,html[data-theme="light"] .contact-trust-line{color:#586b82}
+html[data-theme="light"] .contact-trust-line b{color:#263c55}
+html[data-theme="light"] .contact-secondary-action{color:#263c55;border-color:rgba(71,85,105,.25);background:rgba(255,255,255,.55)}
+html[data-theme="light"] .contact-glass-card{background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(255,255,255,.5));border-color:rgba(100,116,139,.2);box-shadow:0 28px 80px rgba(56,86,125,.15)}
+html[data-theme="light"] .contact-glass-title{color:#263c55}
+html[data-theme="light"] .contact-glass-top{color:#52677f}
+html[data-theme="light"] .contact-glass-bottom span{background:rgba(71,85,105,.09);color:#52677f}
+html[data-theme="light"] .contact-floating-chip{background:rgba(255,255,255,.92);border-color:rgba(100,116,139,.2);box-shadow:0 12px 30px rgba(56,86,125,.12)}
+html[data-theme="light"] .contact-floating-chip b{color:#263c55}
+html[data-theme="light"] .contact-section-heading h2{color:#142238}
+html[data-theme="light"] .contact-detail-card{background:#fff;box-shadow:0 10px 28px rgba(34,58,88,.045)}
+html[data-theme="light"] .contact-detail-text strong,html[data-theme="light"] .contact-hours-v2 strong{color:#172b43}
+html[data-theme="light"] .contact-detail-text small,html[data-theme="light"] .contact-hours-v2 small{color:#6b7f95}
+html[data-theme="light"] .contact-detail-text em,html[data-theme="light"] .contact-hours-v2 span:not(.hours-status){color:#71849a}
+html[data-theme="light"] .contact-hours-v2{background:#edfbf5;border-color:#ccefe0}
+html[data-theme="light"] .contact-form-panel-v2{background:linear-gradient(145deg,#fff,#f7faff);box-shadow:0 24px 60px rgba(34,58,88,.08)}
+html[data-theme="light"] .contact-form-heading-v2 h3{color:#172b43}
+html[data-theme="light"] .contact-form-intro-v2{color:#687c92}
+html[data-theme="light"] .contact-form-v2 label{color:#30465e}
+html[data-theme="light"] .contact-form-v2 input,html[data-theme="light"] .contact-form-v2 textarea{background:#f6f9fd;border-color:#dce5ef;color:#172b43}
+html[data-theme="light"] .contact-form-v2 input::placeholder,html[data-theme="light"] .contact-form-v2 textarea::placeholder{color:#9aaabd}
+html[data-theme="light"] .contact-form-note{color:#8192a5}
+html[data-theme="light"] .contact-location-card-v2{background:linear-gradient(120deg,#fff,#f0f6ff);box-shadow:0 18px 45px rgba(34,58,88,.06)}
+html[data-theme="light"] .contact-location-copy>p{color:#667b92}
+html[data-theme="light"] .contact-location-address strong{color:#263c55}
+html[data-theme="light"] .contact-location-address small{color:#7b8ea3}
+</style>
+
 </head>
 
 
 <body class="contact-page">
+<div class="announcement-bar">
+    <div class="wrap announcement-inner">
+      <span><i class="live-dot"></i> قیمت‌ها و موجودی محصولات به‌روز هستند</span>
+      <span class="announcement-note">برای خرید و دریافت مشاوره با ما در تماس باشید</span>
+      <a href="tel:+989384081327">تماس: ۱۳۲۷ ۴۰۸ ۰۹۳۸</a>
+    </div>
+  </div>
 
     
 
@@ -133,95 +277,25 @@
      HEADER
 ====================================================== -->
 
-<header class="site-header">
-
-    <div class="header-container">
-
-
-        <!-- Logo -->
-
-        <a href="index.html"
-           class="site-logo"
-           aria-label="صفحه اصلی یونیکس شاپ">
-
-            <img src="images/logo.png"
-                 alt="یونیکس شاپ">
-
-        </a>
-
-
-        <!-- Navigation -->
-
-        <nav class="main-nav"
-             aria-label="منوی اصلی">
-
-            <a href="index.html"
-               class="nav-link">
-
-                خانه
-
-            </a>
-
-            <a href="products.html"
-               class="nav-link">
-
-                محصولات
-
-            </a>
-
-            <a href="about.html"
-               class="nav-link">
-
-                درباره ما
-
-            </a>
-
-            <a href="contact.html"
-               class="nav-link active"
-               aria-current="page">
-
-                تماس با ما
-
-            </a>
-
-        </nav>
-
-
-        <!-- Header actions -->
-
-        <div class="header-actions">
-
-            <a href="products.html"
-               class="header-contact">
-
-                مشاهده محصولات
-
-                <span aria-hidden="true">
-                    ←
-                </span>
-
-            </a>
-
-
-            <button
-                class="mobile-menu-button"
-                type="button"
-                aria-label="باز کردن منوی سایت"
-                aria-expanded="false"
-                aria-controls="mainNavigation">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
-        </div>
-
-
+<header class="header" id="home">
+    <div class="wrap header-main">
+      <a class="brand" href="index.html" aria-label="صفحه اصلی یونیکس شاپ"><img src="images/logo.png" alt="یونیکس شاپ" width="160" height="60" style="object-fit: contain;"><span> یونیکس <span class="brand-accent"> شاپ </span><small>دنیای انتخاب هوشمند</small></span></a>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a class="nav-link" href="index.html#home">خانه</a>
+        <a class="nav-link" href="index.html#categories">دسته‌بندی‌ها</a>
+        <a class="nav-link" href="products.html">محصولات</a>
+        <a class="nav-link" href="products.html?finder=1">راهنمای انتخاب</a>
+        <a class="nav-link" href="compare.html">مقایسه محصولات</a>
+        <a class="nav-link" href="about.html">درباره ما</a>
+        <a class="nav-link active" href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-contact" href="contact.html"><span>مشاوره و خرید</span><b>←</b></a>
+        <button class="theme-toggle" type="button" aria-label="تغییر حالت روشن و تاریک" aria-pressed="false"><span class="theme-toggle-icon theme-toggle-sun">☀</span><span class="theme-toggle-track"><span class="theme-toggle-thumb"></span></span><span class="theme-toggle-icon theme-toggle-moon">☾</span></button>
+        <button class="mobile-menu-button" type="button" aria-label="باز کردن منوی سایت" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
     </div>
-
-</header>
+  </header>
 
 
 
@@ -236,536 +310,148 @@
      CONTACT HERO
 ====================================================== -->
 
-<section class="contact-hero">
 
-    <div class="section-container">
+<main class="contact-page-v2">
 
-        <div class="contact-hero-content reveal">
-
-            <span class="section-eyebrow">
-                ارتباط با یونیکس شاپ
-            </span>
-
-            <h1 class="contact-title">
-
-                با ما
-                <span>در تماس باشید</span>
-
-            </h1>
-
-            <p class="contact-intro">
-
-                اگر سوالی درباره محصولات، قیمت‌ها یا خدمات
-                یونیکس شاپ دارید، خوشحال می‌شویم با ما در ارتباط باشید.
-
-            </p>
-
+  <section class="contact-hero-v2">
+    <div class="contact-container-v2">
+      <div class="contact-hero-copy">
+        <span class="contact-kicker"><i></i> ارتباط مستقیم با یونیکس شاپ</span>
+        <h1>برای انتخاب بهتر،<br><span>کنارتان هستیم.</span></h1>
+        <p>برای مشاوره خرید، استعلام موجودی یا پرسیدن هر سؤالی درباره محصولات، از راهی که برایتان راحت‌تر است با ما در ارتباط باشید.</p>
+        <div class="contact-hero-actions">
+          <a class="contact-primary-action" href="tel:09384081327">تماس مستقیم <span>←</span></a>
+          <a class="contact-secondary-action" href="#contact-message">ارسال پیام <span>↓</span></a>
         </div>
-
+        <div class="contact-trust-line">
+          <span class="contact-live-dot"></span>
+          <span>پاسخگویی شنبه تا پنجشنبه</span>
+          <b>۱۰:۰۰ تا ۲۰:۰۰</b>
+        </div>
+      </div>
+      <div class="contact-hero-art" aria-hidden="true">
+        <div class="contact-orbit contact-orbit-one"></div>
+        <div class="contact-orbit contact-orbit-two"></div>
+        <div class="contact-glass-card">
+          <div class="contact-glass-top"><span class="contact-glass-icon">✦</span><span>UNIX SHOP</span><i></i></div>
+          <div class="contact-glass-title">همیشه یک<br><strong>راه ارتباطی</strong><br>وجود دارد.</div>
+          <div class="contact-glass-bottom"><span>مشاوره خرید</span><span>پشتیبانی و راهنمایی</span></div>
+        </div>
+        <span class="contact-floating-chip chip-phone">☎ <b>تماس تلفنی</b></span>
+        <span class="contact-floating-chip chip-message">✉ <b>ارسال پیام</b></span>
+      </div>
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     CONTACT CONTENT
-====================================================== -->
-
-<section class="contact-section">
-
-    <div class="section-container">
-
-        <div class="contact-layout">
-
-
-            <!-- =================================================
-                 CONTACT INFORMATION
-            ================================================== -->
-
-            <div class="contact-info reveal">
-
-                <span class="section-eyebrow">
-                    اطلاعات تماس
-                </span>
-
-                <h2 class="section-title">
-
-                    راه‌های
-                    ارتباط با ما
-
-                </h2>
-
-                <p class="contact-description">
-
-                    برای دریافت اطلاعات بیشتر درباره محصولات
-                    و موجودی، از طریق راه‌های ارتباطی زیر
-                    با یونیکس شاپ در تماس باشید.
-
-                </p>
-
-
-                <div class="contact-items">
-
-
-                    <!-- Address -->
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon"
-                             aria-hidden="true">
-                            <span>⌖</span>
-                        </div>
-
-                        <div>
-
-                            <span class="contact-label">
-                                آدرس
-                            </span>
-
-                            <strong>
-                                ارومیه، آذربایجان غربی
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Phone -->
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon"
-                             aria-hidden="true">
-                            <span>☎</span>
-                        </div>
-
-                        <div>
-
-                            <span class="contact-label">
-                                تلفن
-                            </span>
-
-                            <strong>
-
-                                <a href="tel:04432222124"
-                                   dir="ltr">
-
-                                    ۰۴۴-۳۲۲۲۲۱۲۴
-
-                                </a>
-
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Mobile -->
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon"
-                             aria-hidden="true">
-                            <span>◉</span>
-                        </div>
-
-                        <div>
-
-                            <span class="contact-label">
-                                موبایل
-                            </span>
-
-                            <strong>
-
-                                <a href="tel:09384081327"
-                                   dir="ltr">
-
-                                    ۰۹۳۸-۴۰۸-۱۳۲۷
-
-                                </a>
-
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Email -->
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon"
-                             aria-hidden="true">
-                            <span>✉</span>
-                        </div>
-
-                        <div>
-
-                            <span class="contact-label">
-                                ایمیل
-                            </span>
-
-                            <strong>
-
-                                <a href="mailto:info@unix-shop.ir"
-                                   dir="ltr">
-
-                                    info@unix-shop.ir
-
-                                </a>
-
-                            </strong>
-
-                        </div>
-
-                    </div>
-
-
-                </div>
-
-
-                <!-- Working Hours -->
-
-                <div class="contact-hours">
-
-                    <span>
-                        ساعات پاسخگویی
-                    </span>
-
-                    <strong>
-                        شنبه تا پنجشنبه
-                    </strong>
-
-                    <small>
-                        ۱۰:۰۰ تا ۲۰:۰۰
-                    </small>
-
-                </div>
-
-
-            </div>
-
-
-
-            <!-- =================================================
-                 CONTACT FORM
-            ================================================== -->
-
-            <div class="contact-form-card reveal reveal-delay-1">
-
-                <div class="form-heading">
-
-                    <span class="section-eyebrow">
-                        پیام شما
-                    </span>
-
-                    <h2>
-                        برای ما بنویسید
-                    </h2>
-
-                    <p>
-                        فرم زیر را تکمیل کنید تا با شما تماس بگیریم.
-                    </p>
-
-                </div>
-
-
-                <form
-                    class="contact-form"
-                    id="contactForm"
-                    novalidate>
-
-
-                    <div class="form-row">
-
-
-                        <!-- Name -->
-
-                        <div class="form-group">
-
-                            <label for="contactName">
-                                نام و نام خانوادگی
-                            </label>
-
-                            <input
-                                type="text"
-                                id="contactName"
-                                name="name"
-                                autocomplete="name"
-                                placeholder="نام خود را وارد کنید"
-                                required>
-
-                        </div>
-
-
-                        <!-- Phone -->
-
-                        <div class="form-group">
-
-                            <label for="contactPhone">
-                                شماره تماس
-                            </label>
-
-                            <input
-                                type="tel"
-                                id="contactPhone"
-                                name="phone"
-                                autocomplete="tel"
-                                inputmode="tel"
-                                placeholder="۰۹۱۲..."
-                                required>
-
-                        </div>
-
-
-                    </div>
-
-
-                    <!-- Subject -->
-
-                    <div class="form-group">
-
-                        <label for="contactSubject">
-                            موضوع
-                        </label>
-
-                        <input
-                            type="text"
-                            id="contactSubject"
-                            name="subject"
-                            placeholder="موضوع پیام">
-
-                    </div>
-
-
-                    <!-- Message -->
-
-                    <div class="form-group">
-
-                        <label for="contactMessage">
-                            پیام
-                        </label>
-
-                        <textarea
-                            id="contactMessage"
-                            name="message"
-                            rows="6"
-                            placeholder="پیام خود را بنویسید..."
-                            required></textarea>
-
-                    </div>
-
-
-                    <!-- Submit -->
-
-                    <button
-                        type="submit"
-                        class="contact-submit">
-
-                        ارسال پیام
-
-                        <span aria-hidden="true">
-                            ←
-                        </span>
-
-                    </button>
-
-
-                    <!-- Form status -->
-
-                    <p
-                        class="form-message"
-                        id="formMessage"
-                        role="status"
-                        aria-live="polite"
-                        hidden>
-                    </p>
-
-
-                </form>
-
-            </div>
-
-
+  </section>
+
+  <section class="contact-main-v2">
+    <div class="contact-container-v2">
+      <div class="contact-section-heading">
+        <span class="contact-kicker"><i></i> راه‌های ارتباطی</span>
+        <h2>چطور می‌توانیم <span>کمکتان کنیم؟</span></h2>
+        <p>اطلاعات تماس و راه‌های ارتباط با فروشگاه را در این بخش پیدا می‌کنید.</p>
+      </div>
+
+      <div class="contact-grid-v2">
+        <div class="contact-details-v2">
+          <a class="contact-detail-card contact-detail-featured" href="tel:09384081327">
+            <span class="contact-detail-icon">☎</span>
+            <span class="contact-detail-text"><small>تماس با موبایل</small><strong dir="ltr">۰۹۳۸-۴۰۸-۱۳۲۷</strong><em>برای مشاوره و خرید تماس بگیرید</em></span>
+            <span class="contact-detail-arrow">↗</span>
+          </a>
+          <a class="contact-detail-card" href="tel:04432222124">
+            <span class="contact-detail-icon">⌕</span>
+            <span class="contact-detail-text"><small>تلفن فروشگاه</small><strong dir="ltr">۰۴۴-۳۲۲۲۲۱۲۴</strong><em>تماس با فروشگاه</em></span>
+            <span class="contact-detail-arrow">↗</span>
+          </a>
+          <a class="contact-detail-card" href="mailto:info@unix-shop.ir">
+            <span class="contact-detail-icon">✉</span>
+            <span class="contact-detail-text"><small>پست الکترونیکی</small><strong dir="ltr">info@unix-shop.ir</strong><em>برای ارسال درخواست و پرسش</em></span>
+            <span class="contact-detail-arrow">↗</span>
+          </a>
+          <div class="contact-detail-card contact-address-card">
+            <span class="contact-detail-icon">⌖</span>
+            <span class="contact-detail-text"><small>نشانی فروشگاه</small><strong>ارومیه، خیابان امام</strong><em>مجتمع تجاری فیلیپس، طبقه زیر همکف، پلاک ۲۳</em></span>
+          </div>
+          <div class="contact-hours-v2">
+            <div class="hours-icon">◷</div>
+            <div><small>ساعات پاسخگویی</small><strong>شنبه تا پنجشنبه</strong><span>۱۰:۰۰ تا ۲۰:۰۰</span></div>
+            <span class="hours-status"><i></i> ساعات کاری</span>
+          </div>
         </div>
 
+        <div class="contact-form-panel-v2" id="contact-message">
+          <div class="contact-form-heading-v2">
+            <span class="contact-form-mark">✦</span>
+            <div><small>پیام خود را ثبت کنید</small><h3>برای ما بنویسید</h3></div>
+          </div>
+          <p class="contact-form-intro-v2">اطلاعات زیر را وارد کنید تا بتوانیم درباره درخواستتان با شما ارتباط بگیریم.</p>
+          <form class="contact-form contact-form-v2" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">نام و نام خانوادگی</label>
+                <input type="text" id="contactName" name="name" autocomplete="name" placeholder="مثلاً علی محمدی" required>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">شماره تماس</label>
+                <input type="tel" id="contactPhone" name="phone" autocomplete="tel" inputmode="tel" placeholder="۰۹۱۲۱۲۳۴۵۶۷" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">موضوع پیام <span>(اختیاری)</span></label>
+              <input type="text" id="contactSubject" name="subject" placeholder="مثلاً مشاوره خرید لپ‌تاپ">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">متن پیام</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="چطور می‌توانیم کمکتان کنیم؟" required></textarea>
+            </div>
+            <button type="submit" class="contact-submit">ارسال پیام <span>←</span></button>
+            <p class="form-message" id="formMessage" role="status" aria-live="polite" hidden></p>
+            <small class="contact-form-note">اطلاعات شما فقط برای پاسخ‌گویی به همین درخواست استفاده می‌شود.</small>
+          </form>
+        </div>
+      </div>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- =====================================================
-     LOCATION
-====================================================== -->
-
-<section class="contact-location">
-
-    <div class="section-container">
-
-        <div class="location-card reveal">
-
-
-            <!-- Location information -->
-
-            <div class="location-content">
-
-                <span class="section-eyebrow">
-                    موقعیت فروشگاه
-                </span>
-
-                <h2>
-                    یونیکس شاپ در <span>ارومیه</span>
-                </h2>
-
-                <p>
-                    برای مراجعه حضوری به یونیکس شاپ،
-                    می‌توانید موقعیت فروشگاه را روی نقشه مشاهده
-                    کرده و مسیر رسیدن به فروشگاه را دریافت کنید.
-                </p>
-
-                <a
-                    href="https://www.google.com/maps/dir/?api=1&destination=37.547843,45.069263"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="location-map-button"
-                    aria-label="دریافت مسیر یونیکس شاپ در گوگل مپ">
-
-                    مشاهده مسیر در گوگل مپ
-
-                    <span aria-hidden="true">
-                        ←
-                    </span>
-
-                </a>
-
-            </div>
-
-
-            <!-- Location visual -->
-
-            <div class="location-map">
-
-                <a
-                    href="https://www.google.com/maps/dir/?api=1&destination=37.547843,45.069263"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="باز کردن موقعیت یونیکس شاپ در گوگل مپ">
-
-                    <div class="location-map-overlay">
-
-                        <span class="location-map-pin">
-                            ⌖
-                        </span>
-
-                        <strong>
-                            یونیکس شاپ
-                        </strong>
-
-                        <small>
-                            ارومیه، آذربایجان غربی
-                        </small>
-
-                        <span class="location-map-link">
-                            باز کردن در گوگل مپ
-                        </span>
-
-                    </div>
-
-                </a>
-
-            </div>
-
-
+  <section class="contact-location-v2">
+    <div class="contact-container-v2">
+      <div class="contact-location-card-v2">
+        <div class="contact-location-copy">
+          <span class="contact-kicker"><i></i> مراجعه حضوری</span>
+          <h2>منتظر دیدارتان <span>هستیم.</span></h2>
+          <p>اگر ترجیح می‌دهید محصولات را از نزدیک ببینید یا حضوری مشاوره بگیرید، به فروشگاه یونیکس شاپ در مجتمع تجاری فیلیپس سر بزنید.</p>
+          <div class="contact-location-address"><span>⌖</span><div><small>آدرس فروشگاه</small><strong>ارومیه، خیابان امام، مجتمع تجاری فیلیپس، طبقه زیر همکف، پلاک ۲۳</strong></div></div>
+          <a class="contact-primary-action" href="https://www.google.com/maps/dir/?api=1&destination=37.547843,45.069263" target="_blank" rel="noopener noreferrer">مسیریابی در گوگل مپ <span>↗</span></a>
         </div>
-
+        <a class="contact-map-visual" href="https://www.google.com/maps/dir/?api=1&destination=37.547843,45.069263" target="_blank" rel="noopener noreferrer" aria-label="مسیریابی به فروشگاه یونیکس شاپ">
+          <div class="map-grid-pattern"></div>
+          <div class="map-route-line"></div>
+          <div class="map-pin-pulse"><span>⌖</span></div>
+          <div class="map-label-card"><b>یونیکس شاپ</b><small>ارومیه · مجتمع تجاری فیلیپس</small></div>
+          <span class="map-open-label">باز کردن نقشه <b>↗</b></span>
+        </a>
+      </div>
     </div>
+  </section>
+</main>
 
-</section>
-
-
-<!-- =====================================================
-     FOOTER
-====================================================== -->
-
-<footer class="site-footer">
-
-    <div class="section-container">
-
-        <div class="footer-content">
-
-
-            <!-- Footer brand -->
-
-            <div>
-
-                <a href="index.html"
-                   class="footer-logo"
-                   aria-label="صفحه اصلی یونیکس شاپ">
-
-                    <img src="images/logo.png"
-                         alt="یونیکس شاپ">
-
-                </a>
-
-                <p>
-                    فروشگاه محصولات دیجیتال یونیکس شاپ
-                </p>
-
-            </div>
-
-
-            <!-- Footer links -->
-
-            <div class="footer-links">
-
-                <a href="index.html">
-                    خانه
-                </a>
-
-                <a href="products.html">
-                    محصولات
-                </a>
-
-                <a href="about.html">
-                    درباره ما
-                </a>
-
-                <a href="contact.html"
-                   aria-current="page">
-                    تماس با ما
-                </a>
-
-            </div>
-
-
-        </div>
-
-
-        <div class="footer-bottom">
-
-            <span>
-                © یونیکس شاپ
-            </span>
-
-            <span>
-                تمامی حقوق محفوظ است.
-            </span>
-
-        </div>
-
+<footer class="footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand footer-logo" href="index.html"><img src="images/logo.png" alt="یونیکس شاپ" width="160" height="60" style="object-fit: contain;"><span> یونیکس <span class="brand-accent"> شاپ </span><small>دنیای انتخاب هوشمند</small></span></a><p>انتخاب و بررسی لپ‌تاپ، مانیتور و محصولات دیجیتال؛ ساده‌تر و آگاهانه‌تر.</p><span class="footer-city">⌖ ارومیه، آذربایجان غربی</span></div>
+      <div class="footer-column"><h3>دسترسی سریع</h3><a href="index.html#home">صفحه اصلی</a><a href="index.html#categories">دسته‌بندی محصولات</a><a href="products.html">همه محصولات</a><a href="compare.html">مقایسه محصولات</a></div>
+      <div class="footer-column"><h3>دسته‌بندی‌ها</h3><a href="category/laptop">لپ‌تاپ</a><a href="category/monitor">مانیتور</a><a href="category/accessories">لوازم جانبی</a><a href="products.html?finder=1">راهنمای انتخاب</a></div>
+      <div class="footer-column footer-contact"><h3>ارتباط با ما</h3><a href="tel:+984432222124">۰۴۴-۳۲۲۲۲۱۲۴</a><a href="tel:+989384081327">۰۹۳۸-۴۰۸-۱۳۲۷</a><a href="mailto:info@unix-shop.ir">info@unix-shop.ir</a><p>ارومیه، خیابان امام، مجتمع تجاری فیلیپس، طبقه زیر همکف، پلاک ۲۳</p></div>
     </div>
+    <div class="wrap footer-bottom"><span>© ۱۴۰۵ یونیکس شاپ — تمامی حقوق محفوظ است.</span><span>ساخته‌شده برای انتخاب بهتر <b>✦</b></span></div>
+  </footer>
 
-</footer>
 
 
+<script src="js/main.js?v=2.0.0"></script>
 
-<script src="js/main.js?v=1.6.0"></script>
-
+<nav class="mobile-bottom-nav" aria-label="دسترسی سریع"><a class="mobile-bottom-link" href="index.html#home"><span>⌂</span><small>خانه</small></a><a class="mobile-bottom-link" href="products.html"><span>▦</span><small>محصولات</small></a><a class="mobile-bottom-link" href="products.html?finder=1"><span>✦</span><small>انتخاب</small></a><a class="mobile-bottom-link" href="compare.html"><span>⇄</span><small>مقایسه</small></a><a class="mobile-bottom-link is-active" href="contact.html"><span>⌁</span><small>تماس</small></a></nav>
+<button class="back-to-top" id="backToTop" type="button" aria-label="بازگشت به بالای صفحه">↑</button>
+<script>(function(){const root=document.documentElement,toggle=document.querySelector('.theme-toggle');function setTheme(mode,save){root.setAttribute('data-theme',mode);if(save){try{localStorage.setItem('unix-shop-theme',mode)}catch(e){}}if(toggle){const dark=mode==='dark';toggle.setAttribute('aria-pressed',dark?'true':'false');toggle.setAttribute('aria-label',dark?'فعال کردن حالت روشن':'فعال کردن حالت تاریک')}}setTheme(root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),false);if(toggle)toggle.addEventListener('click',()=>setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark',true));const submit=document.querySelector('.search-submit'),input=document.getElementById('homeSearchInput');if(submit&&input)submit.addEventListener('click',()=>{input.focus();input.dispatchEvent(new Event('input',{bubbles:true}))})})();</script>
 </body>
 
 </html>

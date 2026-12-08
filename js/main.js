@@ -449,7 +449,7 @@ function createFeaturedProductCard(product) {
 
 
                         <small>
-                            ریال
+                            تومان
                         </small>
 
                     </div>
@@ -825,7 +825,7 @@ const number =
     Number(value || 0);
 
 
-return number.toLocaleString(
+return Math.round(number / 10).toLocaleString(
     "fa-IR"
 );
 
@@ -935,7 +935,7 @@ initializeFeaturedProducts();
     function formatSearchPrice(value) {
         const number = Number(value || 0);
         if (!number) return "قیمت نامشخص";
-        return `${number.toLocaleString("fa-IR")} ریال`;
+        return `${Math.round(number / 10).toLocaleString("fa-IR")} تومان`;
     }
 
     function getSearchImageBase(product) {

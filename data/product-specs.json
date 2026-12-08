@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-10-20T07:22:14.836Z",
+  "updated_at": "2026-12-07T14:33:10.340Z",
   "products": {
     "1": {
       "type": "laptop",
@@ -3782,6 +3782,354 @@
         "title": "Lenovo V15 N4500/8(D4)8256 | یونیکس شاپ",
         "description": "لپ‌تاپ Lenovo V15 N4500/8(D4)8256؛ مشاهده مشخصات فنی و اطلاعات محصول در یونیکس شاپ.",
         "product_description": "لپ‌تاپ Lenovo V15 N4500/8(D4)8256. برای بررسی جزئیات بیشتر، مشخصات فنی ثبت‌شده محصول را در یونیکس شاپ مشاهده کنید."
+      }
+    },
+    "71": {
+      "type": "laptop",
+      "basic": {
+        "brand": "لنوو",
+        "model": "Ideapad Slim 3"
+      },
+      "processor": {
+        "brand": "Intel",
+        "model": "Core i3 - 1315U",
+        "family": "Intel",
+        "generation": "13",
+        "cores": 6,
+        "threads": 8,
+        "base_clock": "1.70GHz",
+        "boost_clock": "up to 4.5GHz",
+        "cache": "10",
+        "tdp": ""
+      },
+      "memory": {
+        "capacity_gb": 8,
+        "type": "LPDDR5",
+        "speed_mhz": 4800,
+        "slots": 1,
+        "max_capacity_gb": 8,
+        "upgradeable": false
+      },
+      "storage": {
+        "capacity_gb": 256,
+        "type": "NVMe SSD",
+        "interface": "PCIe® 4.0 SSD",
+        "slots": 1,
+        "additional_slot": false
+      },
+      "graphics": {
+        "type": "integrated",
+        "model": "Intel® UHD Graphics",
+        "vram_gb": 0.5,
+        "vram_mb": 512,
+        "vram_type": "GDDR5",
+        "tgp": ""
+      },
+      "display": {
+        "size_inch": 15.6,
+        "resolution": "1080*1920",
+        "panel": "TN",
+        "refresh_rate_hz": 60,
+        "brightness_nits": 250,
+        "response_time_ms": null,
+        "color_gamut": "",
+        "touch": false
+      },
+      "connectivity": {
+        "wifi": "Wi-Fi® 6, 802.11ax 2x2",
+        "bluetooth": "BT5.2",
+        "ethernet": "ندارد"
+      },
+      "ports": {
+        "usb_a": "2",
+        "usb_c": "1",
+        "thunderbolt": "ندارد",
+        "hdmi": "دارد",
+        "displayport": "ندارد",
+        "audio": "جک 3.5",
+        "card_reader": "دارد"
+      },
+      "physical": {
+        "battery_wh": 47,
+        "weight_kg": 1.69
+      },
+      "features": {
+        "keyboard_backlight": false,
+        "fingerprint": false,
+        "webcam": true
+      },
+      "software": {
+        "os": "بدون سیستم عامل"
+      },
+      "source": {
+        "url": "",
+        "notes": ""
+      },
+      "seo": {
+        "title": "Lenovo ips3 i3 1315U/8(D4)/256 | یونیکس شاپ",
+        "description": "لپ‌تاپ Lenovo ips3 i3 1315U/8(D4)/256؛ مشاهده مشخصات فنی و اطلاعات محصول در یونیکس شاپ.",
+        "product_description": "لپ‌تاپ Lenovo ips3 i3 1315U/8(D4)/256. برای بررسی جزئیات بیشتر، مشخصات فنی ثبت‌شده محصول را در یونیکس شاپ مشاهده کنید."
+      }
+    },
+    "74": {
+      "type": "laptop",
+      "basic": {
+        "brand": "لنوو",
+        "model": "Ideapad Slim 3"
+      },
+      "processor": {
+        "brand": "AMD",
+        "model": "Ryzen 7 - 170",
+        "family": "Ryzen",
+        "generation": "14",
+        "cores": 8,
+        "threads": 16,
+        "base_clock": "3.2GHz",
+        "boost_clock": "up to 4.75 GHz",
+        "cache": "20",
+        "tdp": ""
+      },
+      "memory": {
+        "capacity_gb": 16,
+        "type": "LPDDR5",
+        "speed_mhz": 4800,
+        "slots": 2,
+        "max_capacity_gb": 24,
+        "upgradeable": true
+      },
+      "storage": {
+        "capacity_gb": 512,
+        "type": "NVMe SSD",
+        "interface": "PCIe ۴.۰ x۴",
+        "slots": 2,
+        "additional_slot": true
+      },
+      "graphics": {
+        "type": "integrated",
+        "model": "Radeon 680M",
+        "vram_gb": 2,
+        "vram_mb": 2048,
+        "vram_type": "GDDR5",
+        "tgp": ""
+      },
+      "display": {
+        "size_inch": 15.3,
+        "resolution": "1200*1920",
+        "panel": "IPS",
+        "refresh_rate_hz": 60,
+        "brightness_nits": 300,
+        "response_time_ms": null,
+        "color_gamut": "",
+        "touch": true
+      },
+      "connectivity": {
+        "wifi": "Wi-Fi® 6, 802.11ax 2x2",
+        "bluetooth": "Bluetooth® 5.3 Wireless Card",
+        "ethernet": "ندارد"
+      },
+      "ports": {
+        "usb_a": "2",
+        "usb_c": "1",
+        "thunderbolt": "ندارد",
+        "hdmi": "دارد",
+        "displayport": "خروجی تصویر (DisplayPort) از طریق پورت USB",
+        "audio": "جک 3.5",
+        "card_reader": "دارد"
+      },
+      "physical": {
+        "battery_wh": 50,
+        "weight_kg": 1.59
+      },
+      "features": {
+        "keyboard_backlight": false,
+        "fingerprint": false,
+        "webcam": true
+      },
+      "software": {
+        "os": "Windows 11 Home"
+      },
+      "source": {
+        "url": "",
+        "notes": ""
+      },
+      "seo": {
+        "title": "Lenovo ips3 R7 170/16(D5)/512/Touch | یونیکس شاپ",
+        "description": "لپ‌تاپ Lenovo ips3 R7 170/16(D5)/512/Touch؛ مشاهده مشخصات فنی و اطلاعات محصول در یونیکس شاپ.",
+        "product_description": "لپ‌تاپ Lenovo ips3 R7 170/16(D5)/512/Touch. برای بررسی جزئیات بیشتر، مشخصات فنی ثبت‌شده محصول را در یونیکس شاپ مشاهده کنید."
+      }
+    },
+    "77": {
+      "type": "laptop",
+      "basic": {
+        "brand": "اچ پی",
+        "model": "OmniBook 3 AI 16-bu0305dx"
+      },
+      "processor": {
+        "brand": "Intel",
+        "model": "Core Ultra 5-225U",
+        "family": "Intel",
+        "generation": "نسل ۲ سری Core Ultra اینتل",
+        "cores": 12,
+        "threads": 14,
+        "base_clock": "3.2GHz",
+        "boost_clock": "up to 4.8 GHz",
+        "cache": "12",
+        "tdp": ""
+      },
+      "memory": {
+        "capacity_gb": 8,
+        "type": "DDR5",
+        "speed_mhz": 5600,
+        "slots": 1,
+        "max_capacity_gb": 8,
+        "upgradeable": false
+      },
+      "storage": {
+        "capacity_gb": 512,
+        "type": "NVMe SSD",
+        "interface": "PCIe Gen۴ NVMe M.۲ SSD",
+        "slots": 1,
+        "additional_slot": false
+      },
+      "graphics": {
+        "type": "integrated",
+        "model": "Intel Graphics (integrated)",
+        "vram_gb": 0.5,
+        "vram_mb": 512,
+        "vram_type": "GDDR5",
+        "tgp": ""
+      },
+      "display": {
+        "size_inch": 16,
+        "resolution": "1200*1920",
+        "panel": "IPS",
+        "refresh_rate_hz": 60,
+        "brightness_nits": 300,
+        "response_time_ms": null,
+        "color_gamut": "۶۲.۵ %",
+        "touch": false
+      },
+      "connectivity": {
+        "wifi": "Realtek Wi-Fi ۷ (۲×۲)",
+        "bluetooth": "Bluetooth® 5.3 Wireless Card",
+        "ethernet": "ندارد"
+      },
+      "ports": {
+        "usb_a": "2",
+        "usb_c": "1",
+        "thunderbolt": "ندارد",
+        "hdmi": "دارد",
+        "displayport": "ندارد",
+        "audio": "جک 3.5",
+        "card_reader": "ندارد"
+      },
+      "physical": {
+        "battery_wh": 41,
+        "weight_kg": 1.85
+      },
+      "features": {
+        "keyboard_backlight": false,
+        "fingerprint": false,
+        "webcam": true
+      },
+      "software": {
+        "os": "Windows 11 Home"
+      },
+      "source": {
+        "url": "",
+        "notes": ""
+      },
+      "seo": {
+        "title": "HP OmniBook 3 AI Core Ultra 5 225U/8(D5)/512/Touch | یونیکس شاپ",
+        "description": "لپ‌تاپ HP OmniBook 3 AI Core Ultra 5 225U/8(D5)/512/Touch؛ مشاهده مشخصات فنی و اطلاعات محصول در یونیکس شاپ.",
+        "product_description": "لپ‌تاپ HP OmniBook 3 AI Core Ultra 5 225U/8(D5)/512/Touch. برای بررسی جزئیات بیشتر، مشخصات فنی ثبت‌شده محصول را در یونیکس شاپ مشاهده کنید."
+      }
+    },
+    "79": {
+      "type": "laptop",
+      "basic": {
+        "brand": "لنوو",
+        "model": "V15"
+      },
+      "processor": {
+        "brand": "Intel",
+        "model": "Core i5 -13420H",
+        "family": "Intel",
+        "generation": "13",
+        "cores": 8,
+        "threads": 12,
+        "base_clock": "1.50GHz",
+        "boost_clock": "up to 4.6 GHz",
+        "cache": "12",
+        "tdp": ""
+      },
+      "memory": {
+        "capacity_gb": 16,
+        "type": "DDR4",
+        "speed_mhz": 3200,
+        "slots": 2,
+        "max_capacity_gb": 24,
+        "upgradeable": true
+      },
+      "storage": {
+        "capacity_gb": 512,
+        "type": "NVMe SSD",
+        "interface": "M.۲ ۲۲۴۲ PCIe ۴.۰x۴ NVMe",
+        "slots": 1,
+        "additional_slot": false
+      },
+      "graphics": {
+        "type": "integrated",
+        "model": "Intel® UHD Graphics",
+        "vram_gb": 0.5,
+        "vram_mb": 512,
+        "vram_type": "GDDR5",
+        "tgp": ""
+      },
+      "display": {
+        "size_inch": 15.6,
+        "resolution": "1080*1920",
+        "panel": "TN",
+        "refresh_rate_hz": 60,
+        "brightness_nits": 250,
+        "response_time_ms": null,
+        "color_gamut": "",
+        "touch": false
+      },
+      "connectivity": {
+        "wifi": "Wi-Fi ۵, ۸۰۲.۱۱ac ۲x۲",
+        "bluetooth": "Bluetooth® 5.1",
+        "ethernet": "۱۰۰/۱۰۰۰M (RJ-۴۵)"
+      },
+      "ports": {
+        "usb_a": "2",
+        "usb_c": "1",
+        "thunderbolt": "ندارد",
+        "hdmi": "دارد",
+        "displayport": "خروجی تصویر (DisplayPort) از طریق پورت USB",
+        "audio": "جک 3.5",
+        "card_reader": "دارد"
+      },
+      "physical": {
+        "battery_wh": 38,
+        "weight_kg": 1.65
+      },
+      "features": {
+        "keyboard_backlight": false,
+        "fingerprint": false,
+        "webcam": true
+      },
+      "software": {
+        "os": "بدون سیستم عامل"
+      },
+      "source": {
+        "url": "",
+        "notes": ""
+      },
+      "seo": {
+        "title": "Lenovo V15 i5 13420H/16(D4)/512 | یونیکس شاپ",
+        "description": "لپ‌تاپ Lenovo V15 i5 13420H/16(D4)/512؛ مشاهده مشخصات فنی و اطلاعات محصول در یونیکس شاپ.",
+        "product_description": "لپ‌تاپ Lenovo V15 i5 13420H/16(D4)/512. برای بررسی جزئیات بیشتر، مشخصات فنی ثبت‌شده محصول را در یونیکس شاپ مشاهده کنید."
       }
     }
   }

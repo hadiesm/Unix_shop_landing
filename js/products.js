@@ -1134,7 +1134,7 @@ function createProductCard(product) {
                                     </strong>
 
                                     <small>
-                                        ریال
+                                        تومان
                                     </small>
                                 `
                                 : `
@@ -1340,7 +1340,7 @@ function ensureProductModal() {
                             ></strong>
 
                             <small>
-                                ریال
+                                تومان
                             </small>
 
                         </div>
@@ -3078,13 +3078,9 @@ MONEY
 
 function formatMoney(value) {
 
-    const number =
-        getNumber(value);
+    const number = getNumber(value) / 10;
 
-
-    return number.toLocaleString(
-        "fa-IR"
-    );
+    return Math.round(number).toLocaleString("fa-IR");
 
 }
 
