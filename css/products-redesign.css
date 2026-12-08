@@ -109,3 +109,49 @@
  .unix-products-page .product-image { min-height:190px; }
  .unix-products-page .catalog-controls { grid-template-columns:1fr; }
 }
+
+
+/* =====================================================
+   DARK MODE TEXT CONTRAST FIX
+   Keep catalogue text readable on dark surfaces.
+===================================================== */
+
+[data-theme="dark"] .unix-products-page {
+    --text: #edf2ff;
+    --text-muted: #aab7ce;
+    --surface: #151f34;
+    --page-bg: #0e1526;
+    --input-bg: #101a2d;
+    --catalog-line: rgba(180, 195, 225, .16);
+}
+
+[data-theme="dark"] .unix-products-page .catalog-result,
+[data-theme="dark"] .unix-products-page .catalog-result span,
+[data-theme="dark"] .unix-products-page .category-tree,
+[data-theme="dark"] .unix-products-page .product-info p,
+[data-theme="dark"] .unix-products-page .product-price small,
+[data-theme="dark"] .unix-products-page .product-price-label,
+[data-theme="dark"] .unix-products-page .catalog-price-notice-copy span {
+    color: #aab7ce;
+}
+
+[data-theme="dark"] .unix-products-page .product-info h3,
+[data-theme="dark"] .unix-products-page .product-price strong,
+[data-theme="dark"] .unix-products-page .sidebar-header,
+[data-theme="dark"] .unix-products-page .catalog-result strong,
+[data-theme="dark"] .unix-products-page .catalog-price-notice-copy strong,
+[data-theme="dark"] .unix-products-page .empty-products h3 {
+    color: #edf2ff;
+}
+
+[data-theme="dark"] .unix-products-page .product-category { color: #aaa0ff; }
+[data-theme="dark"] .unix-products-page .category-button { color: #c1cbe0; }
+[data-theme="dark"] .unix-products-page .category-button:hover { background: #202d47; color: #ffffff; }
+[data-theme="dark"] .unix-products-page .category-button.active { background: #7568e8; color: #ffffff; }
+[data-theme="dark"] .unix-products-page .sidebar-header button,
+[data-theme="dark"] .unix-products-page .catalog-price-notice-link { color: #aaa0ff; }
+[data-theme="dark"] .unix-products-page .product-details-button { background: #292447; color: #d7d1ff; }
+[data-theme="dark"] .unix-products-page .product-compare-button { background: #101a2d; color: #eaf0ff; }
+[data-theme="dark"] .unix-products-page .filter-chip { background: #26334d; color: #e3eaff; }
+[data-theme="dark"] .unix-products-page .product-bottom { border-top-color: rgba(180, 195, 225, .14); }
+[data-theme="dark"] .unix-products-page .empty-products { color: #c1cbe0; }
